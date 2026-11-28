@@ -5,13 +5,14 @@ import com.jwebmp.core.plugins.PluginInformation;
 import com.jwebmp.core.plugins.PluginStatus;
 import com.jwebmp.core.services.IPage;
 import com.jwebmp.core.services.IPageConfigurator;
+import com.jwebmp.webawesome.components.WebAwesomePageConfigurator;
 import lombok.Getter;
 import lombok.Setter;
 
 @PluginInformation(pluginName = "Web Awesome Pro",
         pluginDescription = "Make something awesome with open-source web components",
         pluginUniqueName = "WebAwesomePro",
-        pluginVersion = "3.14.0",
+        pluginVersion = WebAwesomePageConfigurator.WEB_AWESOME_VERSION,
         pluginCategories = "ui,web ui, framework,kit",
         pluginSubtitle = "Web Awesome is the biggest open-source library of meticulously designed, highly customizable, and framework-agnostic UI components.",
         pluginSourceUrl = "https://github.com/JWebMP/WebAwesomePro",
@@ -33,7 +34,9 @@ public class WebAwesomeProPageConfigurator
      * When true, Web Awesome Pro will be installed via npm from the private Cloudsmith registry.
      * The .npmrc file will be configured with the required registry and auth token placeholder.
      * The @web.awesome.me/webawesome-pro dependency will be added to package.json.
-     * Requires the WEBAWESOME_NPM_TOKEN environment variable to be set.
+     * Supply a registry token with setNpmToken or the WEBAWESOME_NPM_TOKEN environment variable.
+     * To serve the installed distribution directly, publish its browser assets and point
+     * WebAwesomePageConfigurator at that directory.
      */
     @Getter
     @Setter
@@ -60,7 +63,7 @@ public class WebAwesomeProPageConfigurator
     public IPage<?> configureAngular(IPage<?> page) {
         if (useNpm) {
             page.getBody().addConfiguration(
-                    AnnotationUtils.getTsDependency("@web.awesome.me/webawesome-pro", "^3.13.0", "webawesome-pro")
+                    AnnotationUtils.getTsDependency("@web.awesome.me/webawesome-pro", WebAwesomePageConfigurator.WEB_AWESOME_VERSION, "webawesome-pro")
             );
         }
         return page;

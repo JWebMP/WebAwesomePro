@@ -6,6 +6,17 @@
 
 ---
 
+## [3.15.0]
+
+### Added
+
+- Added `WaRichTextEditor` with HTML and Markdown, Angular form and direct value binding, reset values, plain-text validation, toolbar commands, slots, swatches, and client image, embed, and suggestion providers.
+
+### Changed
+
+- Licensed npm mode now requests `@web.awesome.me/webawesome-pro@3.15.0` through the existing Cloudsmith configuration.
+- Documented dynamic date slots and the `date-picker` and `date-picker__date-picker` replacement parts.
+
 ## [3.14.0]
 
 ### Added

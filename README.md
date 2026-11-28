@@ -10,6 +10,12 @@
 
 WebAwesome Pro is a **JWebMP plugin module** that provides seamless Angular directive wrappers and integration for the WebAwesome open-source web components library. It enables developers to compose rich, responsive layouts and component-based UIs within the JWebMP ecosystem.
 
+### Web Awesome Pro 3.15.0
+
+The Core plugin generates the `angular-awesome@3.15.0` dependency. For licensed npm use, call `WebAwesomeProPageConfigurator.setUseNpm(true)` to request `@web.awesome.me/webawesome-pro@3.15.0` from the configured Cloudsmith registry. Set `WEBAWESOME_NPM_TOKEN` or pass a token using `setNpmToken`. Serve the licensed browser distribution at the Core configurator’s `basePath` or use the project’s configured Web Awesome kit. Keep the runtime and styles on the same version.
+
+`WaRichTextEditor` supports HTML and Markdown, Angular forms, direct value binding, native form reset values, plain-text validation, toolbar commands, and client-side swatches and providers. See the [Java examples](docs/webawesome-3.15-examples.md) and [editor rules](rules/generative/frontend/jwebmp/webawesomepro/rich-text-editor.rules.md). For calendar slots and CSS parts, see the [date-picker rules](rules/generative/frontend/jwebmp/webawesomepro/date-picker.rules.md).
+
 ### Quick Links
 - 🏗️ **[Architecture Docs](docs/architecture/README.md)** – C4 diagrams, sequences, ERD
 - 📚 **[WebAwesome Docs](https://webawesome.com/)** – Official WebAwesome documentation
