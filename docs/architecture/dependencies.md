@@ -10,10 +10,10 @@ com.jwebmp.plugins:web-awesome-pro:2.0.0-SNAPSHOT [JAR]
 └── com.jwebmp.core:jwebmp-testlib [test scope]
 ```
 
-## GuicedEE Injection Tree
+## Guiced Injection Tree
 
 ```
-com.jwebmp.webawesomepro:WebAwesomeProInclusionModule [GuicedEE SPI]
+com.jwebmp.webawesomepro:WebAwesomeProInclusionModule [Guiced SPI]
   └── Registered Bindings:
       - IPageConfigurator → WebAwesomeProPageConfigurator
       - Module scan includes: com.jwebmp.webawesomepro
@@ -36,4 +36,4 @@ provides IPageConfigurator with WebAwesomeProPageConfigurator;
 provides IGuiceScanModuleInclusions with WebAwesomeProInclusionModule;
 ```
 
-These are discovered automatically by GuicedEE at runtime, enabling zero-configuration integration.
+These are discovered automatically by Guiced at runtime, enabling zero-configuration integration.

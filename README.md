@@ -2,7 +2,7 @@
 
 **Status:** Phase 2 Complete ✅ (WaPage Component with 18 sub-components, full test suite)  
 **License:** Apache 2  
-**Java:** 25 LTS | **Build:** Maven | **Frameworks:** JWebMP, WebAwesome, Angular, GuicedEE
+**Java:** 25 LTS | **Build:** Maven | **Frameworks:** JWebMP, WebAwesome, Angular, Guiced
 
 ---
 
@@ -63,7 +63,7 @@ The Core plugin generates the `angular-awesome@3.15.0` dependency. For licensed 
 ## Key Features
 
 - ✅ **Angular Directive Wrappers** for WebAwesome components
-- ✅ **JWebMP Plugin Integration** via IPageConfigurator and GuicedEE SPI
+- ✅ **JWebMP Plugin Integration** via IPageConfigurator and Guiced SPI
 - ✅ **Slot Projection** with ng-content attribute selectors
 - ✅ **Input/Output Bindings** following Angular conventions
 - ✅ **Native Method Access** via @ViewChild and directive APIs
@@ -112,11 +112,11 @@ mvn test jacoco:report
 │  WebAwesome Pro Plugin (this repo)      │
 │  ├─ Angular Directives & Wrappers      │
 │  ├─ JWebMP Plugin Metadata              │
-│  └─ GuicedEE Integration                │
+│  └─ Guiced Integration                │
 └──────────────┬─────────┬────────┬────────┘
                │         │        │
       ┌────────▼─┐  ┌───▼──┐  ┌──▼────────┐
-      │ WebAwesome  │ JWebMP │ GuicedEE  │
+      │ WebAwesome  │ JWebMP │ Guiced  │
       │   Library   │  Core  │    DI     │
       └────────────┘  └──────┘  └─────────┘
 ```
@@ -134,7 +134,7 @@ See **[Architecture Docs](docs/architecture/README.md)** for detailed C4, sequen
 - **docs/architecture/sequence-page-load.md** – Full page initialization flow
 - **docs/architecture/sequence-nav-toggle.md** – Mobile navigation interaction
 - **docs/architecture/erd-domain.md** – Core data model
-- **docs/architecture/dependencies.md** – Maven, GuicedEE, Angular dependency tree
+- **docs/architecture/dependencies.md** – Maven, Guiced, Angular dependency tree
 
 ---
 
@@ -262,7 +262,7 @@ See **[.github/copilot-instructions.md](.github/copilot-instructions.md)** for G
 
 - **WebAwesome Documentation:** https://www.webawesome.io/
 - **JWebMP Documentation:** https://github.com/JWebMP
-- **GuicedEE Documentation:** https://github.com/GuicedEE
+- **Guiced Documentation:** https://github.com/GuicedEE
 - **Angular Documentation:** https://angular.io/
 
 ---
