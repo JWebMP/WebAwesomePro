@@ -12,17 +12,13 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaBarChartDirective", reference = "angular-awesome")
 @NgImportModule("WaBarChartDirective")
-public class WaBarChart<J extends WaBarChart<J>> extends WaChartBase<J>
-{
-    public WaBarChart()
-    {
+public class WaBarChart<J extends WaBarChart<J>> extends WaChartBase<J> {
+    public WaBarChart() {
         super("wa-bar-chart");
     }
 
-    public WaBarChart(String label)
-    {
+    public WaBarChart(String label) {
         this();
         setLabel(label);
     }
 }
-

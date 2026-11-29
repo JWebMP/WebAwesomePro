@@ -1,6 +1,5 @@
 package com.jwebmp.webawesomepro.components.toast;
 
-
 import com.jwebmp.webawesome.components.SpaceTokenCapable;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportModule;
 import com.jwebmp.core.base.angular.client.annotations.references.NgImportReference;
@@ -37,8 +36,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaToastContainerComponent", reference = "angular-awesome")
 @NgImportModule(value = "WaToastContainerComponent")
-public class WaToastContainer<J extends WaToastContainer<J>> extends DivSimple<J> implements SpaceTokenCapable<J>
-{
+public class WaToastContainer<J extends WaToastContainer<J>> extends DivSimple<J> implements SpaceTokenCapable<J> {
     /**
      * Placement of the container on the screen. Supported values:
      * top-start, top-center, top-end, bottom-start, bottom-center, bottom-end
@@ -46,24 +44,19 @@ public class WaToastContainer<J extends WaToastContainer<J>> extends DivSimple<J
     private String placement;
 
     @SuppressWarnings("unchecked")
-    public J setPlacement(String placement)
-    {
+    public J setPlacement(String placement) {
         this.placement = placement;
         return (J) this;
     }
 
-    public WaToastContainer()
-    {
+    public WaToastContainer() {
         setTag("waa-toast-container");
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (placement != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (placement != null) {
                 addAttribute("placement", placement);
             }
         }
@@ -72,8 +65,7 @@ public class WaToastContainer<J extends WaToastContainer<J>> extends DivSimple<J
 
     // Binding helpers
     @SuppressWarnings("unchecked")
-    public J bindPlacement(String variable)
-    {
+    public J bindPlacement(String variable) {
         addAttribute("[placement]", variable);
         return (J) this;
     }

@@ -58,8 +58,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaComboboxComponent", reference = "angular-awesome")
 @NgImportModule("WaComboboxComponent")
-public class WaCombobox<J extends WaCombobox<J>> extends DivSimple<J>
-{
+public class WaCombobox<J extends WaCombobox<J>> extends DivSimple<J> {
     private String value;
     private String placeholder;
     private Boolean disabled;
@@ -150,261 +149,254 @@ public class WaCombobox<J extends WaCombobox<J>> extends DivSimple<J>
     /**
      * Creates a new WaCombobox component
      */
-
     @SuppressWarnings("unchecked")
-    public J setValue(String value)
-    {
+    public J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPlaceholder(String placeholder)
-    {
+    public J setPlaceholder(String placeholder) {
         this.placeholder = placeholder;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setClearable(Boolean clearable)
-    {
+    public J setClearable(Boolean clearable) {
         this.clearable = clearable;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setMultiple(Boolean multiple)
-    {
+    public J setMultiple(Boolean multiple) {
         this.multiple = multiple;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setForm(String form)
-    {
+    public J setForm(String form) {
         this.form = form;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setStart(IComponentHierarchyBase<?, ?> start)
-    {
+    public J setStart(IComponentHierarchyBase<?, ?> start) {
         this.start = start;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setEnd(IComponentHierarchyBase<?, ?> end)
-    {
+    public J setEnd(IComponentHierarchyBase<?, ?> end) {
         this.end = end;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setClearIcon(IComponentHierarchyBase<?, ?> clearIcon)
-    {
+    public J setClearIcon(IComponentHierarchyBase<?, ?> clearIcon) {
         this.clearIcon = clearIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setInputEvent(String inputEvent)
-    {
+    public J setInputEvent(String inputEvent) {
         this.inputEvent = inputEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setChangeEvent(String changeEvent)
-    {
+    public J setChangeEvent(String changeEvent) {
         this.changeEvent = changeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFocusEvent(String focusEvent)
-    {
+    public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBlurEvent(String blurEvent)
-    {
+    public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setClearEvent(String clearEvent)
-    {
+    public J setClearEvent(String clearEvent) {
         this.clearEvent = clearEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setShowEvent(String showEvent)
-    {
+    public J setShowEvent(String showEvent) {
         this.showEvent = showEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHideEvent(String hideEvent)
-    {
+    public J setHideEvent(String hideEvent) {
         this.hideEvent = hideEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setInputValue(String inputValue)
-    {
+    public J setInputValue(String inputValue) {
         this.inputValue = inputValue;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setOpen(Boolean open)
-    {
+    public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAllowCreate(Boolean allowCreate)
-    {
+    public J setAllowCreate(Boolean allowCreate) {
         this.allowCreate = allowCreate;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAutocapitalize(AutoCapitalize autocapitalize)
-    {
+    public J setAutocapitalize(AutoCapitalize autocapitalize) {
         this.autocapitalize = autocapitalize;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAutocorrect(String autocorrect)
-    {
+    public J setAutocorrect(String autocorrect) {
         this.autocorrect = autocorrect;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setInputmode(InputMode inputmode)
-    {
+    public J setInputmode(InputMode inputmode) {
         this.inputmode = inputmode;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setEnterkeyhint(EnterKeyHint enterkeyhint)
-    {
+    public J setEnterkeyhint(EnterKeyHint enterkeyhint) {
         this.enterkeyhint = enterkeyhint;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSpellcheck(Boolean spellcheck)
-    {
+    public J setSpellcheck(Boolean spellcheck) {
         this.spellcheck = spellcheck;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setCreateEvent(String createEvent)
-    {
+    public J setCreateEvent(String createEvent) {
         this.createEvent = createEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setServer(Boolean server)
-    {
+    public J setServer(Boolean server) {
         this.server = server;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLoading(Boolean loading)
-    {
+    public J setLoading(Boolean loading) {
         this.loading = loading;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFilterDebounce(Integer filterDebounce)
-    {
+    public J setFilterDebounce(Integer filterDebounce) {
         this.filterDebounce = filterDebounce;
         return (J) this;
     }
 
     /** Binds Angular Awesome's callback-based {@code dataSource} input. */
     @SuppressWarnings("unchecked")
-    public J bindDataSource(String expression)
-    {
+    public J bindDataSource(String expression) {
         addAttribute("[dataSource]", expression);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J bindLoading(String expression)
-    {
+    public J bindLoading(String expression) {
         addAttribute("[loading]", expression);
         return (J) this;
     }
 
-    @SuppressWarnings("unchecked") public J setLoadingSlot(IComponentHierarchyBase<?, ?> value) { loadingSlot = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setNoResultsSlot(IComponentHierarchyBase<?, ?> value) { noResultsSlot = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setEmptySlot(IComponentHierarchyBase<?, ?> value) { emptySlot = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setErrorSlot(IComponentHierarchyBase<?, ?> value) { errorSlot = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setOptionsRequestEvent(String value) { optionsRequestEvent = value; return (J) this; }
-    @SuppressWarnings("unchecked") public J setOptionsErrorEvent(String value) { optionsErrorEvent = value; return (J) this; }
+    @SuppressWarnings("unchecked")
+    public J setLoadingSlot(IComponentHierarchyBase<?, ?> value) {
+        loadingSlot = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setNoResultsSlot(IComponentHierarchyBase<?, ?> value) {
+        noResultsSlot = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setEmptySlot(IComponentHierarchyBase<?, ?> value) {
+        emptySlot = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setErrorSlot(IComponentHierarchyBase<?, ?> value) {
+        errorSlot = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOptionsRequestEvent(String value) {
+        optionsRequestEvent = value;
+        return (J) this;
+    }
+
+    @SuppressWarnings("unchecked")
+    public J setOptionsErrorEvent(String value) {
+        optionsErrorEvent = value;
+        return (J) this;
+    }
 
     /** Requests options again at runtime; the Angular directive exposes the native method. */
     @SuppressWarnings("unchecked")
-    public J reload()
-    {
+    public J reload() {
         return (J) this;
     }
-    public WaCombobox()
-    {
+
+    public WaCombobox() {
         setTag("wa-combobox");
     }
 
@@ -413,175 +405,135 @@ public class WaCombobox<J extends WaCombobox<J>> extends DivSimple<J>
      *
      * @param label The label text
      */
-    public WaCombobox(String label)
-    {
+    public WaCombobox(String label) {
         this();
         this.label = label;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (value != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (value != null) {
                 addAttribute("value", value);
             }
-            if (placeholder != null)
-            {
+            if (placeholder != null) {
                 addAttribute("placeholder", placeholder);
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (clearable != null && clearable)
-            {
+            if (clearable != null && clearable) {
                 addAttribute("clearable", "");
             }
-            if (multiple != null && multiple)
-            {
+            if (multiple != null && multiple) {
                 addAttribute("multiple", "");
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (label != null)
-            {
+            if (label != null) {
                 addAttribute("label", label);
             }
-            if (hint != null)
-            {
+            if (hint != null) {
                 addAttribute("hint", hint);
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (form != null)
-            {
+            if (form != null) {
                 addAttribute("form", form);
             }
-            if (start != null)
-            {
+            if (start != null) {
                 start.asAttributeBase().addAttribute("slot", "start");
                 add(start);
             }
-            if (end != null)
-            {
+            if (end != null) {
                 end.asAttributeBase().addAttribute("slot", "end");
                 add(end);
             }
-            if (clearIcon != null)
-            {
+            if (clearIcon != null) {
                 clearIcon.asAttributeBase().addAttribute("slot", "clear-icon");
                 add(clearIcon);
             }
 
             // Event handlers
-            if (!Strings.isNullOrEmpty(inputEvent))
-            {
+            if (!Strings.isNullOrEmpty(inputEvent)) {
                 addAttribute("(wa-input)", inputEvent);
             }
-            if (!Strings.isNullOrEmpty(changeEvent))
-            {
+            if (!Strings.isNullOrEmpty(changeEvent)) {
                 addAttribute("(wa-change)", changeEvent);
             }
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("(wa-focus)", focusEvent);
             }
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("(wa-blur)", blurEvent);
             }
-            if (!Strings.isNullOrEmpty(clearEvent))
-            {
+            if (!Strings.isNullOrEmpty(clearEvent)) {
                 addAttribute("(wa-clear)", clearEvent);
             }
-            if (!Strings.isNullOrEmpty(showEvent))
-            {
+            if (!Strings.isNullOrEmpty(showEvent)) {
                 addAttribute("(wa-show)", showEvent);
             }
-            if (!Strings.isNullOrEmpty(hideEvent))
-            {
+            if (!Strings.isNullOrEmpty(hideEvent)) {
                 addAttribute("(wa-hide)", hideEvent);
             }
-            if (!Strings.isNullOrEmpty(createEvent))
-            {
+            if (!Strings.isNullOrEmpty(createEvent)) {
                 addAttribute("(wa-create)", createEvent);
             }
 
             // New 3.4.1 attributes
-            if (!Strings.isNullOrEmpty(inputValue))
-            {
+            if (!Strings.isNullOrEmpty(inputValue)) {
                 addAttribute("input-value", inputValue);
             }
-            if (open != null && open)
-            {
+            if (open != null && open) {
                 addAttribute("open", "");
             }
-            if (allowCreate != null && allowCreate)
-            {
+            if (allowCreate != null && allowCreate) {
                 addAttribute("allow-create", "");
             }
-            if (autocapitalize != null)
-            {
+            if (autocapitalize != null) {
                 addAttribute("autocapitalize", autocapitalize.toString());
             }
-            if (!Strings.isNullOrEmpty(autocorrect))
-            {
+            if (!Strings.isNullOrEmpty(autocorrect)) {
                 addAttribute("autocorrect", autocorrect);
             }
-            if (inputmode != null)
-            {
+            if (inputmode != null) {
                 addAttribute("inputmode", inputmode.toString());
             }
-            if (enterkeyhint != null)
-            {
+            if (enterkeyhint != null) {
                 addAttribute("enterkeyhint", enterkeyhint.toString());
             }
-            if (spellcheck != null && spellcheck)
-            {
+            if (spellcheck != null && spellcheck) {
                 addAttribute("spellcheck", "");
             }
-            if (Boolean.TRUE.equals(server))
-            {
+            if (Boolean.TRUE.equals(server)) {
                 addAttribute("server", "");
             }
-            if (Boolean.TRUE.equals(loading))
-            {
+            if (Boolean.TRUE.equals(loading)) {
                 addAttribute("loading", "");
             }
-            if (filterDebounce != null)
-            {
+            if (filterDebounce != null) {
                 addAttribute("filter-debounce", filterDebounce.toString());
             }
             addSlot(loadingSlot, "loading");
             addSlot(noResultsSlot, "no-results");
             addSlot(emptySlot, "empty");
             addSlot(errorSlot, "error");
-            if (!Strings.isNullOrEmpty(optionsRequestEvent))
-            {
+            if (!Strings.isNullOrEmpty(optionsRequestEvent)) {
                 addAttribute("(wa-options-request)", optionsRequestEvent);
             }
-            if (!Strings.isNullOrEmpty(optionsErrorEvent))
-            {
+            if (!Strings.isNullOrEmpty(optionsErrorEvent)) {
                 addAttribute("(wa-options-error)", optionsErrorEvent);
             }
         }
         super.init();
     }
 
-    private void addSlot(IComponentHierarchyBase<?, ?> component, String slot)
-    {
-        if (component != null)
-        {
+    private void addSlot(IComponentHierarchyBase<?, ?> component, String slot) {
+        if (component != null) {
             component.asAttributeBase().addAttribute("slot", slot);
             add(component);
         }
     }
 }
-

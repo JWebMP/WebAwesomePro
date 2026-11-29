@@ -5,8 +5,7 @@ package com.jwebmp.webawesomepro.components.video;
  * <p>
  * This is a <strong>Pro</strong> token requiring a Web Awesome Pro licence.
  */
-public enum VideoControls
-{
+public enum VideoControls {
     /**
      * No controls are shown.
      */
@@ -24,15 +23,12 @@ public enum VideoControls
 
     private final String value;
 
-    VideoControls(String value)
-    {
+    VideoControls(String value) {
         this.value = value;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }
-

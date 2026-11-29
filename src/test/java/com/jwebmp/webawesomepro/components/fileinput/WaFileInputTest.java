@@ -5,11 +5,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaFileInputTest
-{
+class WaFileInputTest {
     @Test
-    void rendersBasicFileInputTag()
-    {
+    void rendersBasicFileInputTag() {
         var s = new WaFileInput<>().toString(true);
         System.out.println(s);
 
@@ -18,29 +16,23 @@ class WaFileInputTest
     }
 
     @Test
-    void rendersLabelAttribute()
-    {
-        var s = new WaFileInput<>("Upload document")
-                .toString(true);
+    void rendersLabelAttribute() {
+        var s = new WaFileInput<>("Upload document").toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("label=\"Upload document\""), "Label attribute expected");
     }
 
     @Test
-    void rendersAcceptAttribute()
-    {
-        var s = new WaFileInput<>()
-                .setAccept("image/*,.pdf")
-                .toString(true);
+    void rendersAcceptAttribute() {
+        var s = new WaFileInput<>().setAccept("image/*,.pdf").toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("accept=\"image/*,.pdf\""), "Accept attribute expected");
     }
 
     @Test
-    void rendersBooleanAttributes()
-    {
+    void rendersBooleanAttributes() {
         var s = new WaFileInput<>()
                 .setMultiple(true)
                 .setDisabled(true)
@@ -54,8 +46,7 @@ class WaFileInputTest
     }
 
     @Test
-    void omitsFalseBooleans()
-    {
+    void omitsFalseBooleans() {
         var s = new WaFileInput<>()
                 .setMultiple(false)
                 .setDisabled(false)
@@ -69,41 +60,31 @@ class WaFileInputTest
     }
 
     @Test
-    void rendersSizeAttribute()
-    {
-        var s = new WaFileInput<>()
-                .setSize(Size.Small)
-                .toString(true);
+    void rendersSizeAttribute() {
+        var s = new WaFileInput<>().setSize(Size.Small).toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("size=\"small\""), "Size small expected");
     }
 
     @Test
-    void rendersHintAttribute()
-    {
-        var s = new WaFileInput<>()
-                .setHint("Max 5MB per file")
-                .toString(true);
+    void rendersHintAttribute() {
+        var s = new WaFileInput<>().setHint("Max 5MB per file").toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("hint=\"Max 5MB per file\""), "Hint attribute expected");
     }
 
     @Test
-    void rendersFormAttribute()
-    {
-        var s = new WaFileInput<>()
-                .setForm("uploadForm")
-                .toString(true);
+    void rendersFormAttribute() {
+        var s = new WaFileInput<>().setForm("uploadForm").toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("form=\"uploadForm\""), "Form attribute expected");
     }
 
     @Test
-    void rendersAllAttributesTogether()
-    {
+    void rendersAllAttributesTogether() {
         var s = new WaFileInput<>()
                 .setLabel("Attachments")
                 .setAccept(".pdf,.doc,.docx")
@@ -124,4 +105,3 @@ class WaFileInputTest
         assertTrue(s.contains("</wa-file-input>"), "Closing tag expected");
     }
 }
-

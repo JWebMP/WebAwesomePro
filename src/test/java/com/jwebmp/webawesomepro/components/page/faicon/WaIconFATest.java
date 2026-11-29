@@ -10,11 +10,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaIconFATest
-{
+class WaIconFATest {
     @Test
-    void rendersFreeRegularAndBrandsCatalogs()
-    {
+    void rendersFreeRegularAndBrandsCatalogs() {
         String regular = new WaIconFA<>(FontAwesomeFreeRegularIcons.heart).toString(true);
         assertTrue(regular.contains("family=\"classic\""), regular);
         assertTrue(regular.contains("variant=\"regular\""), regular);
@@ -25,8 +23,7 @@ class WaIconFATest
     }
 
     @Test
-    void rendersVellumNameFamilyAndStyleThroughExistingInterface()
-    {
+    void rendersVellumNameFamilyAndStyleThroughExistingInterface() {
         IFontAwesomeIcon icon = FontAwesomeVellumIcons.address_card;
         String html = new WaIconFA<>(icon).toString(true);
         assertTrue(html.contains("name=\"address-card\""), html);
@@ -35,12 +32,11 @@ class WaIconFATest
     }
 
     @Test
-    void supportsOnlyAvailableExplicitStyles()
-    {
+    void supportsOnlyAvailableExplicitStyles() {
         String html = new WaIconFA<>(FontAwesomeSharpIcons.house, IconVariant.Thin).toString(true);
         assertTrue(html.contains("family=\"sharp\""), html);
         assertTrue(html.contains("variant=\"thin\""), html);
-        assertThrows(IllegalArgumentException.class,
-                () -> new WaIconFA<>(FontAwesomeVellumIcons.house, IconVariant.Thin));
+        assertThrows(
+                IllegalArgumentException.class, () -> new WaIconFA<>(FontAwesomeVellumIcons.house, IconVariant.Thin));
     }
 }

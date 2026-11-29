@@ -12,17 +12,13 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaRadarChartDirective", reference = "angular-awesome")
 @NgImportModule("WaRadarChartDirective")
-public class WaRadarChart<J extends WaRadarChart<J>> extends WaChartBase<J>
-{
-    public WaRadarChart()
-    {
+public class WaRadarChart<J extends WaRadarChart<J>> extends WaChartBase<J> {
+    public WaRadarChart() {
         super("wa-radar-chart");
     }
 
-    public WaRadarChart(String label)
-    {
+    public WaRadarChart(String label) {
         this();
         setLabel(label);
     }
 }
-

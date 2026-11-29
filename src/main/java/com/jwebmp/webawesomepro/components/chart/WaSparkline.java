@@ -13,11 +13,8 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaSparklineDirective", reference = "angular-awesome")
 @NgImportModule("WaSparklineDirective")
-public class WaSparkline<J extends WaSparkline<J>> extends DivSimple<J>
-{
-    public WaSparkline()
-    {
+public class WaSparkline<J extends WaSparkline<J>> extends DivSimple<J> {
+    public WaSparkline() {
         setTag("wa-sparkline");
     }
 }
-

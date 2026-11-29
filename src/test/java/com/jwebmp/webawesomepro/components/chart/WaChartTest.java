@@ -4,13 +4,11 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaChartTest
-{
+class WaChartTest {
     // ── WaChart (general purpose) ──────────────────────────────────────
 
     @Test
-    void rendersBasicChartTag()
-    {
+    void rendersBasicChartTag() {
         var s = new WaChart<>().toString(true);
         System.out.println(s);
 
@@ -21,8 +19,7 @@ class WaChartTest
     // ── WaBarChart ─────────────────────────────────────────────────────
 
     @Test
-    void rendersBarChartTag()
-    {
+    void rendersBarChartTag() {
         var s = new WaBarChart<>().toString(true);
         System.out.println(s);
 
@@ -31,8 +28,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersBarChartWithLabel()
-    {
+    void rendersBarChartWithLabel() {
         var s = new WaBarChart<>("Sales Data").toString(true);
         System.out.println(s);
 
@@ -40,8 +36,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersBarChartWithAllAttributes()
-    {
+    void rendersBarChartWithAllAttributes() {
         var s = new WaBarChart<>("Revenue")
                 .setDescription("Quarterly revenue overview")
                 .setXAxisLabel("Quarter")
@@ -64,8 +59,7 @@ class WaChartTest
     // ── WaLineChart ────────────────────────────────────────────────────
 
     @Test
-    void rendersLineChartTag()
-    {
+    void rendersLineChartTag() {
         var s = new WaLineChart<>().toString(true);
         System.out.println(s);
 
@@ -74,8 +68,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersLineChartWithAxes()
-    {
+    void rendersLineChartWithAxes() {
         var s = new WaLineChart<>("Trends")
                 .setXAxisLabel("Month")
                 .setYAxisLabel("Users")
@@ -92,8 +85,7 @@ class WaChartTest
     // ── WaPieChart ─────────────────────────────────────────────────────
 
     @Test
-    void rendersPieChartTag()
-    {
+    void rendersPieChartTag() {
         var s = new WaPieChart<>().toString(true);
         System.out.println(s);
 
@@ -102,8 +94,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersPieChartWithLegend()
-    {
+    void rendersPieChartWithLegend() {
         var s = new WaPieChart<>("Market Share")
                 .setLegendPosition(LegendPosition.Right)
                 .toString(true);
@@ -116,8 +107,7 @@ class WaChartTest
     // ── WaDoughnutChart ────────────────────────────────────────────────
 
     @Test
-    void rendersDoughnutChartTag()
-    {
+    void rendersDoughnutChartTag() {
         var s = new WaDoughnutChart<>().toString(true);
         System.out.println(s);
 
@@ -126,8 +116,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersDoughnutChartWithDescription()
-    {
+    void rendersDoughnutChartWithDescription() {
         var s = new WaDoughnutChart<>("Budget")
                 .setDescription("Spending breakdown")
                 .setLegendPosition(LegendPosition.Left)
@@ -142,8 +131,7 @@ class WaChartTest
     // ── WaBubbleChart ──────────────────────────────────────────────────
 
     @Test
-    void rendersBubbleChartTag()
-    {
+    void rendersBubbleChartTag() {
         var s = new WaBubbleChart<>().toString(true);
         System.out.println(s);
 
@@ -152,8 +140,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersBubbleChartWithAxes()
-    {
+    void rendersBubbleChartWithAxes() {
         var s = new WaBubbleChart<>("Correlations")
                 .setXAxisLabel("Height")
                 .setYAxisLabel("Weight")
@@ -168,8 +155,7 @@ class WaChartTest
     // ── WaRadarChart ───────────────────────────────────────────────────
 
     @Test
-    void rendersRadarChartTag()
-    {
+    void rendersRadarChartTag() {
         var s = new WaRadarChart<>().toString(true);
         System.out.println(s);
 
@@ -178,8 +164,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersRadarChartWithLabel()
-    {
+    void rendersRadarChartWithLabel() {
         var s = new WaRadarChart<>("Skills")
                 .setDescription("Team competency overview")
                 .toString(true);
@@ -192,8 +177,7 @@ class WaChartTest
     // ── WaScatterChart ─────────────────────────────────────────────────
 
     @Test
-    void rendersScatterChartTag()
-    {
+    void rendersScatterChartTag() {
         var s = new WaScatterChart<>().toString(true);
         System.out.println(s);
 
@@ -202,8 +186,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersScatterChartWithAxes()
-    {
+    void rendersScatterChartWithAxes() {
         var s = new WaScatterChart<>("Data Points")
                 .setXAxisLabel("X")
                 .setYAxisLabel("Y")
@@ -220,8 +203,7 @@ class WaChartTest
     // ── WaPolarAreaChart ───────────────────────────────────────────────
 
     @Test
-    void rendersPolarAreaChartTag()
-    {
+    void rendersPolarAreaChartTag() {
         var s = new WaPolarAreaChart<>().toString(true);
         System.out.println(s);
 
@@ -230,8 +212,7 @@ class WaChartTest
     }
 
     @Test
-    void rendersPolarAreaChartWithLabel()
-    {
+    void rendersPolarAreaChartWithLabel() {
         var s = new WaPolarAreaChart<>("Distribution")
                 .setLegendPosition(LegendPosition.Right)
                 .toString(true);
@@ -244,8 +225,7 @@ class WaChartTest
     // ── WaSparkline ────────────────────────────────────────────────────
 
     @Test
-    void rendersSparklineTag()
-    {
+    void rendersSparklineTag() {
         var s = new WaSparkline<>().toString(true);
         System.out.println(s);
 
@@ -256,11 +236,8 @@ class WaChartTest
     // ── Stacked false omission ─────────────────────────────────────────
 
     @Test
-    void omitsStackedWhenFalse()
-    {
-        var s = new WaBarChart<>("Test")
-                .setStacked(false)
-                .toString(true);
+    void omitsStackedWhenFalse() {
+        var s = new WaBarChart<>("Test").setStacked(false).toString(true);
         System.out.println(s);
 
         assertFalse(s.contains("stacked=\"\""), "Stacked should not render when false");
@@ -269,12 +246,10 @@ class WaChartTest
     // ── LegendPosition enum ────────────────────────────────────────────
 
     @Test
-    void legendPositionToStringIsLowercase()
-    {
+    void legendPositionToStringIsLowercase() {
         assertEquals("top", LegendPosition.Top.toString());
         assertEquals("bottom", LegendPosition.Bottom.toString());
         assertEquals("left", LegendPosition.Left.toString());
         assertEquals("right", LegendPosition.Right.toString());
     }
 }
-

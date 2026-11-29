@@ -51,8 +51,7 @@ import lombok.Getter;
 @NgImportReference(value = "WaDataGridDirective", reference = "angular-awesome")
 @NgImportModule("WaDataGridDirective")
 public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
-        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J>
-{
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, TypographyTokenCapable<J> {
     // ---------------------------------------------------------------------
     // Reflected attributes
     // ---------------------------------------------------------------------
@@ -211,8 +210,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
     /**
      * Creates a new data grid rendering {@code <wa-data-grid>}.
      */
-    public WaDataGrid()
-    {
+    public WaDataGrid() {
         setTag("wa-data-grid");
     }
 
@@ -221,8 +219,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      *
      * @param rowKey The row property used as the unique row identifier
      */
-    public WaDataGrid(String rowKey)
-    {
+    public WaDataGrid(String rowKey) {
         this();
         this.rowKey = rowKey;
     }
@@ -232,141 +229,121 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
     // ---------------------------------------------------------------------
 
     @SuppressWarnings("unchecked")
-    public J setRowKey(String rowKey)
-    {
+    public J setRowKey(String rowKey) {
         this.rowKey = rowKey;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSelectable(DataGridSelectable selectable)
-    {
+    public J setSelectable(DataGridSelectable selectable) {
         this.selectable = selectable;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAppearance(DataGridAppearance appearance)
-    {
+    public J setAppearance(DataGridAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPageSize(Integer pageSize)
-    {
+    public J setPageSize(Integer pageSize) {
         this.pageSize = pageSize;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setMaxMultiSort(Integer maxMultiSort)
-    {
+    public J setMaxMultiSort(Integer maxMultiSort) {
         this.maxMultiSort = maxMultiSort;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFilterDebounce(Integer filterDebounce)
-    {
+    public J setFilterDebounce(Integer filterDebounce) {
         this.filterDebounce = filterDebounce;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPaginate(Boolean paginate)
-    {
+    public J setPaginate(Boolean paginate) {
         this.paginate = paginate;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithoutSortRemoval(Boolean withoutSortRemoval)
-    {
+    public J setWithoutSortRemoval(Boolean withoutSortRemoval) {
         this.withoutSortRemoval = withoutSortRemoval;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSortDescFirst(Boolean sortDescFirst)
-    {
+    public J setSortDescFirst(Boolean sortDescFirst) {
         this.sortDescFirst = sortDescFirst;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithSearch(Boolean withSearch)
-    {
+    public J setWithSearch(Boolean withSearch) {
         this.withSearch = withSearch;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setResizable(Boolean resizable)
-    {
+    public J setResizable(Boolean resizable) {
         this.resizable = resizable;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setReorderable(Boolean reorderable)
-    {
+    public J setReorderable(Boolean reorderable) {
         this.reorderable = reorderable;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPinnable(Boolean pinnable)
-    {
+    public J setPinnable(Boolean pinnable) {
         this.pinnable = pinnable;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithColumnMenu(Boolean withColumnMenu)
-    {
+    public J setWithColumnMenu(Boolean withColumnMenu) {
         this.withColumnMenu = withColumnMenu;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setWithColumnsMenu(Boolean withColumnsMenu)
-    {
+    public J setWithColumnsMenu(Boolean withColumnsMenu) {
         this.withColumnsMenu = withColumnsMenu;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setStriped(Boolean striped)
-    {
+    public J setStriped(Boolean striped) {
         this.striped = striped;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFilterFromLeafRows(Boolean filterFromLeafRows)
-    {
+    public J setFilterFromLeafRows(Boolean filterFromLeafRows) {
         this.filterFromLeafRows = filterFromLeafRows;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setServer(Boolean server)
-    {
+    public J setServer(Boolean server) {
         this.server = server;
         return (J) this;
     }
@@ -376,127 +353,109 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
     // ---------------------------------------------------------------------
 
     @SuppressWarnings("unchecked")
-    public J setAccentColor(String accentColor)
-    {
+    public J setAccentColor(String accentColor) {
         this.accentColor = accentColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setMaxHeight(String maxHeight)
-    {
+    public J setMaxHeight(String maxHeight) {
         this.maxHeight = maxHeight;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRowHeight(String rowHeight)
-    {
+    public J setRowHeight(String rowHeight) {
         this.rowHeight = rowHeight;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHeaderRowHeight(String headerRowHeight)
-    {
+    public J setHeaderRowHeight(String headerRowHeight) {
         this.headerRowHeight = headerRowHeight;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setCellPadding(String cellPadding)
-    {
+    public J setCellPadding(String cellPadding) {
         this.cellPadding = cellPadding;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHeaderBackground(String headerBackground)
-    {
+    public J setHeaderBackground(String headerBackground) {
         this.headerBackground = headerBackground;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setStripeBackground(String stripeBackground)
-    {
+    public J setStripeBackground(String stripeBackground) {
         this.stripeBackground = stripeBackground;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSelectedBackground(String selectedBackground)
-    {
+    public J setSelectedBackground(String selectedBackground) {
         this.selectedBackground = selectedBackground;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setIndentSize(String indentSize)
-    {
+    public J setIndentSize(String indentSize) {
         this.indentSize = indentSize;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBackgroundColor(String backgroundColor)
-    {
+    public J setBackgroundColor(String backgroundColor) {
         this.backgroundColor = backgroundColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setTextColor(String textColor)
-    {
+    public J setTextColor(String textColor) {
         this.textColor = textColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBorderColor(String borderColor)
-    {
+    public J setBorderColor(String borderColor) {
         this.borderColor = borderColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBorderWidth(String borderWidth)
-    {
+    public J setBorderWidth(String borderWidth) {
         this.borderWidth = borderWidth;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBorderRadius(String borderRadius)
-    {
+    public J setBorderRadius(String borderRadius) {
         this.borderRadius = borderRadius;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHeaderTextColor(String headerTextColor)
-    {
+    public J setHeaderTextColor(String headerTextColor) {
         this.headerTextColor = headerTextColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRowHoverBackground(String rowHoverBackground)
-    {
+    public J setRowHoverBackground(String rowHoverBackground) {
         this.rowHoverBackground = rowHoverBackground;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFocusRing(String focusRing)
-    {
+    public J setFocusRing(String focusRing) {
         this.focusRing = focusRing;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setTransitionDuration(String transitionDuration)
-    {
+    public J setTransitionDuration(String transitionDuration) {
         this.transitionDuration = transitionDuration;
         return (J) this;
     }
@@ -506,22 +465,19 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
     // ---------------------------------------------------------------------
 
     @SuppressWarnings("unchecked")
-    public J setEmptySlot(IComponentHierarchyBase<?, ?> emptySlot)
-    {
+    public J setEmptySlot(IComponentHierarchyBase<?, ?> emptySlot) {
         this.emptySlot = emptySlot;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setNoResultsSlot(IComponentHierarchyBase<?, ?> noResultsSlot)
-    {
+    public J setNoResultsSlot(IComponentHierarchyBase<?, ?> noResultsSlot) {
         this.noResultsSlot = noResultsSlot;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLoadingSlot(IComponentHierarchyBase<?, ?> loadingSlot)
-    {
+    public J setLoadingSlot(IComponentHierarchyBase<?, ?> loadingSlot) {
         this.loadingSlot = loadingSlot;
         return (J) this;
     }
@@ -531,99 +487,85 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
     // ---------------------------------------------------------------------
 
     @SuppressWarnings("unchecked")
-    public J setSortChangeEvent(String sortChangeEvent)
-    {
+    public J setSortChangeEvent(String sortChangeEvent) {
         this.sortChangeEvent = sortChangeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRowSelectEvent(String rowSelectEvent)
-    {
+    public J setRowSelectEvent(String rowSelectEvent) {
         this.rowSelectEvent = rowSelectEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPageChangeEvent(String pageChangeEvent)
-    {
+    public J setPageChangeEvent(String pageChangeEvent) {
         this.pageChangeEvent = pageChangeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFilterChangeEvent(String filterChangeEvent)
-    {
+    public J setFilterChangeEvent(String filterChangeEvent) {
         this.filterChangeEvent = filterChangeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRowExpandEvent(String rowExpandEvent)
-    {
+    public J setRowExpandEvent(String rowExpandEvent) {
         this.rowExpandEvent = rowExpandEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRowCollapseEvent(String rowCollapseEvent)
-    {
+    public J setRowCollapseEvent(String rowCollapseEvent) {
         this.rowCollapseEvent = rowCollapseEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setDataRequestEvent(String dataRequestEvent)
-    {
+    public J setDataRequestEvent(String dataRequestEvent) {
         this.dataRequestEvent = dataRequestEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setDataErrorEvent(String dataErrorEvent)
-    {
+    public J setDataErrorEvent(String dataErrorEvent) {
         this.dataErrorEvent = dataErrorEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setColumnMoveEvent(String columnMoveEvent)
-    {
+    public J setColumnMoveEvent(String columnMoveEvent) {
         this.columnMoveEvent = columnMoveEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setColumnResizeEvent(String columnResizeEvent)
-    {
+    public J setColumnResizeEvent(String columnResizeEvent) {
         this.columnResizeEvent = columnResizeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setColumnVisibilityChangeEvent(String columnVisibilityChangeEvent)
-    {
+    public J setColumnVisibilityChangeEvent(String columnVisibilityChangeEvent) {
         this.columnVisibilityChangeEvent = columnVisibilityChangeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setColumnPinEvent(String columnPinEvent)
-    {
+    public J setColumnPinEvent(String columnPinEvent) {
         this.columnPinEvent = columnPinEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setCellClickEvent(String cellClickEvent)
-    {
+    public J setCellClickEvent(String cellClickEvent) {
         this.cellClickEvent = cellClickEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setCellContextmenuEvent(String cellContextmenuEvent)
-    {
+    public J setCellContextmenuEvent(String cellContextmenuEvent) {
         this.cellContextmenuEvent = cellContextmenuEvent;
         return (J) this;
     }
@@ -639,8 +581,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindData(String expression)
-    {
+    public J bindData(String expression) {
         addAttribute("[data]", expression);
         return (J) this;
     }
@@ -652,8 +593,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindColumns(String expression)
-    {
+    public J bindColumns(String expression) {
         addAttribute("[columns]", expression);
         return (J) this;
     }
@@ -665,8 +605,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSort(String expression)
-    {
+    public J bindSort(String expression) {
         addAttribute("[sort]", expression);
         return (J) this;
     }
@@ -678,8 +617,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindSelectedKeys(String expression)
-    {
+    public J bindSelectedKeys(String expression) {
         addAttribute("[selectedKeys]", expression);
         return (J) this;
     }
@@ -691,8 +629,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindExpandedKeys(String expression)
-    {
+    public J bindExpandedKeys(String expression) {
         addAttribute("[expandedKeys]", expression);
         return (J) this;
     }
@@ -704,8 +641,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindFilters(String expression)
-    {
+    public J bindFilters(String expression) {
         addAttribute("[filters]", expression);
         return (J) this;
     }
@@ -717,8 +653,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindDataSource(String expression)
-    {
+    public J bindDataSource(String expression) {
         addAttribute("[dataSource]", expression);
         return (J) this;
     }
@@ -730,8 +665,7 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindTotal(String expression)
-    {
+    public J bindTotal(String expression) {
         addAttribute("[total]", expression);
         return (J) this;
     }
@@ -743,254 +677,192 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
      * @return This component
      */
     @SuppressWarnings("unchecked")
-    public J bindLoading(String expression)
-    {
+    public J bindLoading(String expression) {
         addAttribute("[loading]", expression);
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
+    protected void init() {
+        if (!isInitialized()) {
             // ----- reflected attributes -----
-            if (!Strings.isNullOrEmpty(rowKey))
-            {
+            if (!Strings.isNullOrEmpty(rowKey)) {
                 addAttribute("row-key", rowKey);
             }
-            if (selectable != null)
-            {
+            if (selectable != null) {
                 addAttribute("selectable", selectable.toString());
             }
-            if (!Strings.isNullOrEmpty(label))
-            {
+            if (!Strings.isNullOrEmpty(label)) {
                 addAttribute("label", label);
             }
-            if (appearance != null)
-            {
+            if (appearance != null) {
                 addAttribute("appearance", appearance.toString());
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (pageSize != null)
-            {
+            if (pageSize != null) {
                 addAttribute("page-size", pageSize.toString());
             }
-            if (maxMultiSort != null)
-            {
+            if (maxMultiSort != null) {
                 addAttribute("max-multi-sort", maxMultiSort.toString());
             }
-            if (filterDebounce != null)
-            {
+            if (filterDebounce != null) {
                 addAttribute("filter-debounce", filterDebounce.toString());
             }
 
             // ----- booleans -----
-            if (paginate != null && paginate)
-            {
+            if (paginate != null && paginate) {
                 addAttribute("paginate", "");
             }
-            if (withoutSortRemoval != null && withoutSortRemoval)
-            {
+            if (withoutSortRemoval != null && withoutSortRemoval) {
                 addAttribute("without-sort-removal", "");
             }
-            if (sortDescFirst != null && sortDescFirst)
-            {
+            if (sortDescFirst != null && sortDescFirst) {
                 addAttribute("sort-desc-first", "");
             }
-            if (withSearch != null && withSearch)
-            {
+            if (withSearch != null && withSearch) {
                 addAttribute("with-search", "");
             }
-            if (resizable != null && resizable)
-            {
+            if (resizable != null && resizable) {
                 addAttribute("resizable", "");
             }
-            if (reorderable != null && reorderable)
-            {
+            if (reorderable != null && reorderable) {
                 addAttribute("reorderable", "");
             }
-            if (pinnable != null && pinnable)
-            {
+            if (pinnable != null && pinnable) {
                 addAttribute("pinnable", "");
             }
-            if (withColumnMenu != null && withColumnMenu)
-            {
+            if (withColumnMenu != null && withColumnMenu) {
                 addAttribute("with-column-menu", "");
             }
-            if (withColumnsMenu != null && withColumnsMenu)
-            {
+            if (withColumnsMenu != null && withColumnsMenu) {
                 addAttribute("with-columns-menu", "");
             }
-            if (striped != null && striped)
-            {
+            if (striped != null && striped) {
                 addAttribute("striped", "");
             }
-            if (filterFromLeafRows != null && filterFromLeafRows)
-            {
+            if (filterFromLeafRows != null && filterFromLeafRows) {
                 addAttribute("filter-from-leaf-rows", "");
             }
-            if (server != null && server)
-            {
+            if (server != null && server) {
                 addAttribute("server", "");
             }
 
             // ----- CSS custom properties -----
-            if (!Strings.isNullOrEmpty(accentColor))
-            {
+            if (!Strings.isNullOrEmpty(accentColor)) {
                 addStyle("--accent-color", accentColor);
             }
-            if (!Strings.isNullOrEmpty(maxHeight))
-            {
+            if (!Strings.isNullOrEmpty(maxHeight)) {
                 addStyle("--max-height", maxHeight);
             }
-            if (!Strings.isNullOrEmpty(rowHeight))
-            {
+            if (!Strings.isNullOrEmpty(rowHeight)) {
                 addStyle("--row-height", rowHeight);
             }
-            if (!Strings.isNullOrEmpty(headerRowHeight))
-            {
+            if (!Strings.isNullOrEmpty(headerRowHeight)) {
                 addStyle("--header-row-height", headerRowHeight);
             }
-            if (!Strings.isNullOrEmpty(cellPadding))
-            {
+            if (!Strings.isNullOrEmpty(cellPadding)) {
                 addStyle("--cell-padding", cellPadding);
             }
-            if (!Strings.isNullOrEmpty(headerBackground))
-            {
+            if (!Strings.isNullOrEmpty(headerBackground)) {
                 addStyle("--header-background", headerBackground);
             }
-            if (!Strings.isNullOrEmpty(stripeBackground))
-            {
+            if (!Strings.isNullOrEmpty(stripeBackground)) {
                 addStyle("--stripe-background", stripeBackground);
             }
-            if (!Strings.isNullOrEmpty(selectedBackground))
-            {
+            if (!Strings.isNullOrEmpty(selectedBackground)) {
                 addStyle("--selected-background", selectedBackground);
             }
-            if (!Strings.isNullOrEmpty(indentSize))
-            {
+            if (!Strings.isNullOrEmpty(indentSize)) {
                 addStyle("--indent-size", indentSize);
             }
-            if (!Strings.isNullOrEmpty(backgroundColor))
-            {
+            if (!Strings.isNullOrEmpty(backgroundColor)) {
                 addStyle("--background-color", backgroundColor);
             }
-            if (!Strings.isNullOrEmpty(textColor))
-            {
+            if (!Strings.isNullOrEmpty(textColor)) {
                 addStyle("--text-color", textColor);
             }
-            if (!Strings.isNullOrEmpty(borderColor))
-            {
+            if (!Strings.isNullOrEmpty(borderColor)) {
                 addStyle("--border-color", borderColor);
             }
-            if (!Strings.isNullOrEmpty(borderWidth))
-            {
+            if (!Strings.isNullOrEmpty(borderWidth)) {
                 addStyle("--border-width", borderWidth);
             }
-            if (!Strings.isNullOrEmpty(borderRadius))
-            {
+            if (!Strings.isNullOrEmpty(borderRadius)) {
                 addStyle("--border-radius", borderRadius);
             }
-            if (!Strings.isNullOrEmpty(headerTextColor))
-            {
+            if (!Strings.isNullOrEmpty(headerTextColor)) {
                 addStyle("--header-text-color", headerTextColor);
             }
-            if (!Strings.isNullOrEmpty(rowHoverBackground))
-            {
+            if (!Strings.isNullOrEmpty(rowHoverBackground)) {
                 addStyle("--row-hover-background", rowHoverBackground);
             }
-            if (!Strings.isNullOrEmpty(focusRing))
-            {
+            if (!Strings.isNullOrEmpty(focusRing)) {
                 addStyle("--focus-ring", focusRing);
             }
-            if (!Strings.isNullOrEmpty(transitionDuration))
-            {
+            if (!Strings.isNullOrEmpty(transitionDuration)) {
                 addStyle("--transition-duration", transitionDuration);
             }
 
             // ----- slots -----
-            if (emptySlot != null)
-            {
-                emptySlot.asAttributeBase()
-                         .addAttribute("slot", "empty");
+            if (emptySlot != null) {
+                emptySlot.asAttributeBase().addAttribute("slot", "empty");
                 add(emptySlot);
             }
-            if (noResultsSlot != null)
-            {
-                noResultsSlot.asAttributeBase()
-                             .addAttribute("slot", "no-results");
+            if (noResultsSlot != null) {
+                noResultsSlot.asAttributeBase().addAttribute("slot", "no-results");
                 add(noResultsSlot);
             }
-            if (loadingSlot != null)
-            {
-                loadingSlot.asAttributeBase()
-                           .addAttribute("slot", "loading");
+            if (loadingSlot != null) {
+                loadingSlot.asAttributeBase().addAttribute("slot", "loading");
                 add(loadingSlot);
             }
 
             // ----- events -----
-            if (!Strings.isNullOrEmpty(sortChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(sortChangeEvent)) {
                 addAttribute("(wa-sort-change)", sortChangeEvent);
             }
-            if (!Strings.isNullOrEmpty(rowSelectEvent))
-            {
+            if (!Strings.isNullOrEmpty(rowSelectEvent)) {
                 addAttribute("(wa-row-select)", rowSelectEvent);
             }
-            if (!Strings.isNullOrEmpty(pageChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(pageChangeEvent)) {
                 addAttribute("(wa-page-change)", pageChangeEvent);
             }
-            if (!Strings.isNullOrEmpty(filterChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(filterChangeEvent)) {
                 addAttribute("(wa-filter-change)", filterChangeEvent);
             }
-            if (!Strings.isNullOrEmpty(rowExpandEvent))
-            {
+            if (!Strings.isNullOrEmpty(rowExpandEvent)) {
                 addAttribute("(wa-row-expand)", rowExpandEvent);
             }
-            if (!Strings.isNullOrEmpty(rowCollapseEvent))
-            {
+            if (!Strings.isNullOrEmpty(rowCollapseEvent)) {
                 addAttribute("(wa-row-collapse)", rowCollapseEvent);
             }
-            if (!Strings.isNullOrEmpty(dataRequestEvent))
-            {
+            if (!Strings.isNullOrEmpty(dataRequestEvent)) {
                 addAttribute("(wa-data-request)", dataRequestEvent);
             }
-            if (!Strings.isNullOrEmpty(dataErrorEvent))
-            {
+            if (!Strings.isNullOrEmpty(dataErrorEvent)) {
                 addAttribute("(wa-data-error)", dataErrorEvent);
             }
-            if (!Strings.isNullOrEmpty(columnMoveEvent))
-            {
+            if (!Strings.isNullOrEmpty(columnMoveEvent)) {
                 addAttribute("(wa-column-move)", columnMoveEvent);
             }
-            if (!Strings.isNullOrEmpty(columnResizeEvent))
-            {
+            if (!Strings.isNullOrEmpty(columnResizeEvent)) {
                 addAttribute("(wa-column-resize)", columnResizeEvent);
             }
-            if (!Strings.isNullOrEmpty(columnVisibilityChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(columnVisibilityChangeEvent)) {
                 addAttribute("(wa-column-visibility-change)", columnVisibilityChangeEvent);
             }
-            if (!Strings.isNullOrEmpty(columnPinEvent))
-            {
+            if (!Strings.isNullOrEmpty(columnPinEvent)) {
                 addAttribute("(wa-column-pin)", columnPinEvent);
             }
-            if (!Strings.isNullOrEmpty(cellClickEvent))
-            {
+            if (!Strings.isNullOrEmpty(cellClickEvent)) {
                 addAttribute("(wa-cell-click)", cellClickEvent);
             }
-            if (!Strings.isNullOrEmpty(cellContextmenuEvent))
-            {
+            if (!Strings.isNullOrEmpty(cellContextmenuEvent)) {
                 addAttribute("(wa-cell-contextmenu)", cellContextmenuEvent);
             }
         }
         super.init();
     }
 }
-

@@ -26,8 +26,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaVideoDirective", reference = "angular-awesome")
 @NgImportModule("WaVideoDirective")
-public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
-{
+public class WaVideo<J extends WaVideo<J>> extends DivSimple<J> {
     /**
      * The video's controls preset.
      */
@@ -136,8 +135,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
     /**
      * Creates a new WaVideo component.
      */
-    public WaVideo()
-    {
+    public WaVideo() {
         setTag("wa-video");
     }
 
@@ -146,262 +144,225 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      *
      * @param src The video source URL
      */
-    public WaVideo(String src)
-    {
+    public WaVideo(String src) {
         this();
         this.src = src;
     }
 
     @SuppressWarnings("unchecked")
-    public J setControls(VideoControls controls)
-    {
+    public J setControls(VideoControls controls) {
         this.controls = controls;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setThumbnails(String thumbnails)
-    {
+    public J setThumbnails(String thumbnails) {
         this.thumbnails = thumbnails;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSrc(String src)
-    {
+    public J setSrc(String src) {
         this.src = src;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPoster(String poster)
-    {
+    public J setPoster(String poster) {
         this.poster = poster;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setTitle(String title)
-    {
+    public J setTitle(String title) {
         this.title = title;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPlaying(Boolean playing)
-    {
+    public J setPlaying(Boolean playing) {
         this.playing = playing;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setMuted(Boolean muted)
-    {
+    public J setMuted(Boolean muted) {
         this.muted = muted;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setVolume(String volume)
-    {
+    public J setVolume(String volume) {
         this.volume = volume;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setVolume(double volume)
-    {
+    public J setVolume(double volume) {
         this.volume = String.valueOf(volume);
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setDuration(String duration)
-    {
+    public J setDuration(String duration) {
         this.duration = duration;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setCurrentTime(String currentTime)
-    {
+    public J setCurrentTime(String currentTime) {
         this.currentTime = currentTime;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAutoplay(Boolean autoplay)
-    {
+    public J setAutoplay(Boolean autoplay) {
         this.autoplay = autoplay;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLoop(Boolean loop)
-    {
+    public J setLoop(Boolean loop) {
         this.loop = loop;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAutoplayMuted(Boolean autoplayMuted)
-    {
+    public J setAutoplayMuted(Boolean autoplayMuted) {
         this.autoplayMuted = autoplayMuted;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setAutoplayOnVisible(Boolean autoplayOnVisible)
-    {
+    public J setAutoplayOnVisible(Boolean autoplayOnVisible) {
         this.autoplayOnVisible = autoplayOnVisible;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPreload(VideoPreload preload)
-    {
+    public J setPreload(VideoPreload preload) {
         this.preload = preload;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setIconLibrary(String iconLibrary)
-    {
+    public J setIconLibrary(String iconLibrary) {
         this.iconLibrary = iconLibrary;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setControlsColor(String controlsColor)
-    {
+    public J setControlsColor(String controlsColor) {
         this.controlsColor = controlsColor;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setControlsBackground(String controlsBackground)
-    {
+    public J setControlsBackground(String controlsBackground) {
         this.controlsBackground = controlsBackground;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPosterPlayButtonBackground(String posterPlayButtonBackground)
-    {
+    public J setPosterPlayButtonBackground(String posterPlayButtonBackground) {
         this.posterPlayButtonBackground = posterPlayButtonBackground;
         return (J) this;
     }
 
     // Slot setters
     @SuppressWarnings("unchecked")
-    public J setControlsStart(IComponentHierarchyBase<?, ?> controlsStart)
-    {
+    public J setControlsStart(IComponentHierarchyBase<?, ?> controlsStart) {
         this.controlsStart = controlsStart;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setControlsAfterPlay(IComponentHierarchyBase<?, ?> controlsAfterPlay)
-    {
+    public J setControlsAfterPlay(IComponentHierarchyBase<?, ?> controlsAfterPlay) {
         this.controlsAfterPlay = controlsAfterPlay;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPosterIcon(IComponentHierarchyBase<?, ?> posterIcon)
-    {
+    public J setPosterIcon(IComponentHierarchyBase<?, ?> posterIcon) {
         this.posterIcon = posterIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPlayIcon(IComponentHierarchyBase<?, ?> playIcon)
-    {
+    public J setPlayIcon(IComponentHierarchyBase<?, ?> playIcon) {
         this.playIcon = playIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPauseIcon(IComponentHierarchyBase<?, ?> pauseIcon)
-    {
+    public J setPauseIcon(IComponentHierarchyBase<?, ?> pauseIcon) {
         this.pauseIcon = pauseIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setVolumeIcon(IComponentHierarchyBase<?, ?> volumeIcon)
-    {
+    public J setVolumeIcon(IComponentHierarchyBase<?, ?> volumeIcon) {
         this.volumeIcon = volumeIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setMuteIcon(IComponentHierarchyBase<?, ?> muteIcon)
-    {
+    public J setMuteIcon(IComponentHierarchyBase<?, ?> muteIcon) {
         this.muteIcon = muteIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFullscreenIcon(IComponentHierarchyBase<?, ?> fullscreenIcon)
-    {
+    public J setFullscreenIcon(IComponentHierarchyBase<?, ?> fullscreenIcon) {
         this.fullscreenIcon = fullscreenIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setExitFullscreenIcon(IComponentHierarchyBase<?, ?> exitFullscreenIcon)
-    {
+    public J setExitFullscreenIcon(IComponentHierarchyBase<?, ?> exitFullscreenIcon) {
         this.exitFullscreenIcon = exitFullscreenIcon;
         return (J) this;
     }
 
     // Event setters
     @SuppressWarnings("unchecked")
-    public J setTimeupdateEvent(String timeupdateEvent)
-    {
+    public J setTimeupdateEvent(String timeupdateEvent) {
         this.timeupdateEvent = timeupdateEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPlayEvent(String playEvent)
-    {
+    public J setPlayEvent(String playEvent) {
         this.playEvent = playEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setPauseEvent(String pauseEvent)
-    {
+    public J setPauseEvent(String pauseEvent) {
         this.pauseEvent = pauseEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setVolumechangeEvent(String volumechangeEvent)
-    {
+    public J setVolumechangeEvent(String volumechangeEvent) {
         this.volumechangeEvent = volumechangeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setErrorEvent(String errorEvent)
-    {
+    public J setErrorEvent(String errorEvent) {
         this.errorEvent = errorEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setEndedEvent(String endedEvent)
-    {
+    public J setEndedEvent(String endedEvent) {
         this.endedEvent = endedEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLoadedmetadataEvent(String loadedmetadataEvent)
-    {
+    public J setLoadedmetadataEvent(String loadedmetadataEvent) {
         this.loadedmetadataEvent = loadedmetadataEvent;
         return (J) this;
     }
@@ -412,8 +373,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J play()
-    {
+    public J play() {
         return (J) this;
     }
 
@@ -423,8 +383,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J pause()
-    {
+    public J pause() {
         return (J) this;
     }
 
@@ -434,8 +393,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J togglePlay()
-    {
+    public J togglePlay() {
         return (J) this;
     }
 
@@ -445,8 +403,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J toggleMute()
-    {
+    public J toggleMute() {
         return (J) this;
     }
 
@@ -457,8 +414,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J seek(double time)
-    {
+    public J seek(double time) {
         return (J) this;
     }
 
@@ -469,8 +425,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setPlaybackVolume(double volume)
-    {
+    public J setPlaybackVolume(double volume) {
         return (J) this;
     }
 
@@ -481,8 +436,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J setPlaybackRate(double rate)
-    {
+    public J setPlaybackRate(double rate) {
         return (J) this;
     }
 
@@ -492,8 +446,7 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J requestFullscreen()
-    {
+    public J requestFullscreen() {
         return (J) this;
     }
 
@@ -503,184 +456,136 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J exitFullscreen()
-    {
+    public J exitFullscreen() {
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (controls != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (controls != null) {
                 addAttribute("controls", controls.toString());
             }
-            if (thumbnails != null)
-            {
+            if (thumbnails != null) {
                 addAttribute("thumbnails", thumbnails);
             }
-            if (src != null)
-            {
+            if (src != null) {
                 addAttribute("src", src);
             }
-            if (poster != null)
-            {
+            if (poster != null) {
                 addAttribute("poster", poster);
             }
-            if (title != null)
-            {
+            if (title != null) {
                 addAttribute("title", title);
             }
-            if (volume != null)
-            {
+            if (volume != null) {
                 addAttribute("volume", volume);
             }
-            if (duration != null)
-            {
+            if (duration != null) {
                 addAttribute("duration", duration);
             }
-            if (currentTime != null)
-            {
+            if (currentTime != null) {
                 addAttribute("current-time", currentTime);
             }
-            if (preload != null)
-            {
+            if (preload != null) {
                 addAttribute("preload", preload.toString());
             }
-            if (iconLibrary != null)
-            {
+            if (iconLibrary != null) {
                 addAttribute("icon-library", iconLibrary);
             }
 
             // Boolean attributes
-            if (playing != null && playing)
-            {
+            if (playing != null && playing) {
                 addAttribute("playing", "");
             }
-            if (muted != null && muted)
-            {
+            if (muted != null && muted) {
                 addAttribute("muted", "");
             }
-            if (autoplay != null && autoplay)
-            {
+            if (autoplay != null && autoplay) {
                 addAttribute("autoplay", "");
             }
-            if (loop != null && loop)
-            {
+            if (loop != null && loop) {
                 addAttribute("loop", "");
             }
-            if (autoplayMuted != null && autoplayMuted)
-            {
+            if (autoplayMuted != null && autoplayMuted) {
                 addAttribute("autoplay-muted", "");
             }
-            if (autoplayOnVisible != null && autoplayOnVisible)
-            {
+            if (autoplayOnVisible != null && autoplayOnVisible) {
                 addAttribute("autoplay-on-visible", "");
             }
 
             // CSS custom properties
-            if (!Strings.isNullOrEmpty(controlsColor))
-            {
+            if (!Strings.isNullOrEmpty(controlsColor)) {
                 addStyle("--controls-color", controlsColor);
             }
-            if (!Strings.isNullOrEmpty(controlsBackground))
-            {
+            if (!Strings.isNullOrEmpty(controlsBackground)) {
                 addStyle("--controls-background", controlsBackground);
             }
-            if (!Strings.isNullOrEmpty(posterPlayButtonBackground))
-            {
+            if (!Strings.isNullOrEmpty(posterPlayButtonBackground)) {
                 addStyle("--poster-play-button-background", posterPlayButtonBackground);
             }
 
             // Events
-            if (!Strings.isNullOrEmpty(timeupdateEvent))
-            {
+            if (!Strings.isNullOrEmpty(timeupdateEvent)) {
                 addAttribute("(timeupdate)", timeupdateEvent);
             }
-            if (!Strings.isNullOrEmpty(playEvent))
-            {
+            if (!Strings.isNullOrEmpty(playEvent)) {
                 addAttribute("(play)", playEvent);
             }
-            if (!Strings.isNullOrEmpty(pauseEvent))
-            {
+            if (!Strings.isNullOrEmpty(pauseEvent)) {
                 addAttribute("(pause)", pauseEvent);
             }
-            if (!Strings.isNullOrEmpty(volumechangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(volumechangeEvent)) {
                 addAttribute("(volumechange)", volumechangeEvent);
             }
-            if (!Strings.isNullOrEmpty(errorEvent))
-            {
+            if (!Strings.isNullOrEmpty(errorEvent)) {
                 addAttribute("(error)", errorEvent);
             }
-            if (!Strings.isNullOrEmpty(endedEvent))
-            {
+            if (!Strings.isNullOrEmpty(endedEvent)) {
                 addAttribute("(ended)", endedEvent);
             }
-            if (!Strings.isNullOrEmpty(loadedmetadataEvent))
-            {
+            if (!Strings.isNullOrEmpty(loadedmetadataEvent)) {
                 addAttribute("(loadedmetadata)", loadedmetadataEvent);
             }
 
             // Slots
-            if (controlsStart != null)
-            {
-                controlsStart.asAttributeBase()
-                             .addAttribute("slot", "controls-start");
+            if (controlsStart != null) {
+                controlsStart.asAttributeBase().addAttribute("slot", "controls-start");
                 add(controlsStart);
             }
-            if (controlsAfterPlay != null)
-            {
-                controlsAfterPlay.asAttributeBase()
-                                 .addAttribute("slot", "controls-after-play");
+            if (controlsAfterPlay != null) {
+                controlsAfterPlay.asAttributeBase().addAttribute("slot", "controls-after-play");
                 add(controlsAfterPlay);
             }
-            if (posterIcon != null)
-            {
-                posterIcon.asAttributeBase()
-                          .addAttribute("slot", "poster-icon");
+            if (posterIcon != null) {
+                posterIcon.asAttributeBase().addAttribute("slot", "poster-icon");
                 add(posterIcon);
             }
-            if (playIcon != null)
-            {
-                playIcon.asAttributeBase()
-                        .addAttribute("slot", "play-icon");
+            if (playIcon != null) {
+                playIcon.asAttributeBase().addAttribute("slot", "play-icon");
                 add(playIcon);
             }
-            if (pauseIcon != null)
-            {
-                pauseIcon.asAttributeBase()
-                         .addAttribute("slot", "pause-icon");
+            if (pauseIcon != null) {
+                pauseIcon.asAttributeBase().addAttribute("slot", "pause-icon");
                 add(pauseIcon);
             }
-            if (volumeIcon != null)
-            {
-                volumeIcon.asAttributeBase()
-                          .addAttribute("slot", "volume-icon");
+            if (volumeIcon != null) {
+                volumeIcon.asAttributeBase().addAttribute("slot", "volume-icon");
                 add(volumeIcon);
             }
-            if (muteIcon != null)
-            {
-                muteIcon.asAttributeBase()
-                        .addAttribute("slot", "mute-icon");
+            if (muteIcon != null) {
+                muteIcon.asAttributeBase().addAttribute("slot", "mute-icon");
                 add(muteIcon);
             }
-            if (fullscreenIcon != null)
-            {
-                fullscreenIcon.asAttributeBase()
-                              .addAttribute("slot", "fullscreen-icon");
+            if (fullscreenIcon != null) {
+                fullscreenIcon.asAttributeBase().addAttribute("slot", "fullscreen-icon");
                 add(fullscreenIcon);
             }
-            if (exitFullscreenIcon != null)
-            {
-                exitFullscreenIcon.asAttributeBase()
-                                  .addAttribute("slot", "exit-fullscreen-icon");
+            if (exitFullscreenIcon != null) {
+                exitFullscreenIcon.asAttributeBase().addAttribute("slot", "exit-fullscreen-icon");
                 add(exitFullscreenIcon);
             }
         }
         super.init();
     }
 }
-

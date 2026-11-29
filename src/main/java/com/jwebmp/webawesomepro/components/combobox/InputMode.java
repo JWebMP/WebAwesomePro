@@ -4,8 +4,7 @@ package com.jwebmp.webawesomepro.components.combobox;
  * Input mode options for WaCombobox.
  * Controls virtual keyboard behavior on mobile devices.
  */
-public enum InputMode
-{
+public enum InputMode {
     None,
     Text,
     Decimal,
@@ -16,9 +15,7 @@ public enum InputMode
     Url;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

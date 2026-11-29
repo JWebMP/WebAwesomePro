@@ -19,8 +19,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaVideoPlaylistDirective", reference = "angular-awesome")
 @NgImportModule("WaVideoPlaylistDirective")
-public class WaVideoPlaylist<J extends WaVideoPlaylist<J>> extends DivSimple<J>
-{
+public class WaVideoPlaylist<J extends WaVideoPlaylist<J>> extends DivSimple<J> {
     /**
      * The controls preset forwarded to each child {@code <wa-video>}. Default {@code full}.
      */
@@ -39,28 +38,24 @@ public class WaVideoPlaylist<J extends WaVideoPlaylist<J>> extends DivSimple<J>
     /**
      * Creates a new WaVideoPlaylist component.
      */
-    public WaVideoPlaylist()
-    {
+    public WaVideoPlaylist() {
         setTag("wa-video-playlist");
     }
 
     @SuppressWarnings("unchecked")
-    public J setControls(VideoControls controls)
-    {
+    public J setControls(VideoControls controls) {
         this.controls = controls;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setIconLibrary(String iconLibrary)
-    {
+    public J setIconLibrary(String iconLibrary) {
         this.iconLibrary = iconLibrary;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setVideoChangeEvent(String videoChangeEvent)
-    {
+    public J setVideoChangeEvent(String videoChangeEvent) {
         this.videoChangeEvent = videoChangeEvent;
         return (J) this;
     }
@@ -71,8 +66,7 @@ public class WaVideoPlaylist<J extends WaVideoPlaylist<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J next()
-    {
+    public J next() {
         return (J) this;
     }
 
@@ -82,8 +76,7 @@ public class WaVideoPlaylist<J extends WaVideoPlaylist<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J previous()
-    {
+    public J previous() {
         return (J) this;
     }
 
@@ -94,30 +87,23 @@ public class WaVideoPlaylist<J extends WaVideoPlaylist<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J goTo(int index)
-    {
+    public J goTo(int index) {
         return (J) this;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (controls != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (controls != null) {
                 addAttribute("controls", controls.toString());
             }
-            if (iconLibrary != null)
-            {
+            if (iconLibrary != null) {
                 addAttribute("icon-library", iconLibrary);
             }
-            if (!Strings.isNullOrEmpty(videoChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(videoChangeEvent)) {
                 addAttribute("(wa-video-change)", videoChangeEvent);
             }
         }
         super.init();
     }
 }
-

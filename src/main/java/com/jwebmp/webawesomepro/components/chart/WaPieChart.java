@@ -12,17 +12,13 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaPieChartDirective", reference = "angular-awesome")
 @NgImportModule("WaPieChartDirective")
-public class WaPieChart<J extends WaPieChart<J>> extends WaChartBase<J>
-{
-    public WaPieChart()
-    {
+public class WaPieChart<J extends WaPieChart<J>> extends WaChartBase<J> {
+    public WaPieChart() {
         super("wa-pie-chart");
     }
 
-    public WaPieChart(String label)
-    {
+    public WaPieChart(String label) {
         this();
         setLabel(label);
     }
 }
-

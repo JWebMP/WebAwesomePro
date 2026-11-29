@@ -48,8 +48,7 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaFileInputDirective", reference = "angular-awesome")
 @NgImportModule("WaFileInputDirective")
-public class WaFileInput<J extends WaFileInput<J>> extends DivSimple<J>
-{
+public class WaFileInput<J extends WaFileInput<J>> extends DivSimple<J> {
     private String accept;
     private Boolean multiple;
     private Boolean disabled;
@@ -70,92 +69,79 @@ public class WaFileInput<J extends WaFileInput<J>> extends DivSimple<J>
     /**
      * Creates a new WaFileInput component
      */
-
     @SuppressWarnings("unchecked")
-    public J setAccept(String accept)
-    {
+    public J setAccept(String accept) {
         this.accept = accept;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setMultiple(Boolean multiple)
-    {
+    public J setMultiple(Boolean multiple) {
         this.multiple = multiple;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setDisabled(Boolean disabled)
-    {
+    public J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setLabel(String label)
-    {
+    public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setHint(String hint)
-    {
+    public J setHint(String hint) {
         this.hint = hint;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setRequired(Boolean required)
-    {
+    public J setRequired(Boolean required) {
         this.required = required;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setSize(Size size)
-    {
+    public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setForm(String form)
-    {
+    public J setForm(String form) {
         this.form = form;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setButton(IComponentHierarchyBase<?, ?> button)
-    {
+    public J setButton(IComponentHierarchyBase<?, ?> button) {
         this.button = button;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setChangeEvent(String changeEvent)
-    {
+    public J setChangeEvent(String changeEvent) {
         this.changeEvent = changeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setFocusEvent(String focusEvent)
-    {
+    public J setFocusEvent(String focusEvent) {
         this.focusEvent = focusEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public J setBlurEvent(String blurEvent)
-    {
+    public J setBlurEvent(String blurEvent) {
         this.blurEvent = blurEvent;
         return (J) this;
     }
-    public WaFileInput()
-    {
+
+    public WaFileInput() {
         setTag("wa-file-input");
     }
 
@@ -164,70 +150,54 @@ public class WaFileInput<J extends WaFileInput<J>> extends DivSimple<J>
      *
      * @param label The label text
      */
-    public WaFileInput(String label)
-    {
+    public WaFileInput(String label) {
         this();
         this.label = label;
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (accept != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (accept != null) {
                 addAttribute("accept", accept);
             }
-            if (multiple != null && multiple)
-            {
+            if (multiple != null && multiple) {
                 addAttribute("multiple", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (label != null)
-            {
+            if (label != null) {
                 addAttribute("label", label);
             }
-            if (hint != null)
-            {
+            if (hint != null) {
                 addAttribute("hint", hint);
             }
-            if (required != null && required)
-            {
+            if (required != null && required) {
                 addAttribute("required", "");
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (form != null)
-            {
+            if (form != null) {
                 addAttribute("form", form);
             }
-            if (button != null)
-            {
+            if (button != null) {
                 button.asAttributeBase().addAttribute("slot", "button");
                 add(button);
             }
 
             // Event handlers
-            if (!Strings.isNullOrEmpty(changeEvent))
-            {
+            if (!Strings.isNullOrEmpty(changeEvent)) {
                 addAttribute("(wa-change)", changeEvent);
             }
-            if (!Strings.isNullOrEmpty(focusEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusEvent)) {
                 addAttribute("(wa-focus)", focusEvent);
             }
-            if (!Strings.isNullOrEmpty(blurEvent))
-            {
+            if (!Strings.isNullOrEmpty(blurEvent)) {
                 addAttribute("(wa-blur)", blurEvent);
             }
         }
         super.init();
     }
 }
-

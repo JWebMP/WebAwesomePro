@@ -5,8 +5,7 @@ package com.jwebmp.webawesomepro.components.datagrid;
  * <p>
  * Introduced with Web Awesome 3.11.0.
  */
-public enum DataGridSelectable
-{
+public enum DataGridSelectable {
     /**
      * Selection is disabled
      */
@@ -23,9 +22,7 @@ public enum DataGridSelectable
     Multiple;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

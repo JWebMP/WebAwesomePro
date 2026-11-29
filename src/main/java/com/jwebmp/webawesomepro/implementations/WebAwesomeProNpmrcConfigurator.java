@@ -16,24 +16,19 @@ import java.util.Set;
  *     <li>The auth token (from explicit value or ${WEBAWESOME_NPM_TOKEN} env variable)</li>
  * </ul>
  */
-public class WebAwesomeProNpmrcConfigurator implements NpmrcConfigurator
-{
+public class WebAwesomeProNpmrcConfigurator implements NpmrcConfigurator {
     @Override
-    public Set<String> lines()
-    {
-        if (WebAwesomeProPageConfigurator.isUseNpm())
-        {
+    public Set<String> lines() {
+        if (WebAwesomeProPageConfigurator.isUseNpm()) {
             String authToken = Strings.isNullOrEmpty(WebAwesomeProPageConfigurator.getNpmToken())
                     ? "${WEBAWESOME_NPM_TOKEN}"
                     : WebAwesomeProPageConfigurator.getNpmToken();
 
             return Set.of(
                     "@web.awesome.me:registry=https://npm.cloudsmith.io/fortawesome/webawesome-pro/",
-                    "//npm.cloudsmith.io/fortawesome/webawesome-pro/:_authToken=" + authToken
-            );
+                    "//npm.cloudsmith.io/fortawesome/webawesome-pro/:_authToken=" + authToken);
         }
 
         return Set.of();
     }
 }
-

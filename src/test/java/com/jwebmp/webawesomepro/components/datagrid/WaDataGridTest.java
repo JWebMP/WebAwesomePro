@@ -6,11 +6,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaDataGridTest
-{
+class WaDataGridTest {
     @Test
-    void rendersBasicDataGridTag()
-    {
+    void rendersBasicDataGridTag() {
         var s = new WaDataGrid<>().toString(true);
         System.out.println(s);
 
@@ -19,8 +17,7 @@ class WaDataGridTest
     }
 
     @Test
-    void rendersReflectedAttributes()
-    {
+    void rendersReflectedAttributes() {
         var s = new WaDataGrid<>("id")
                 .setSelectable(DataGridSelectable.Multiple)
                 .setLabel("Orders")
@@ -43,8 +40,7 @@ class WaDataGridTest
     }
 
     @Test
-    void rendersBooleanAttributes()
-    {
+    void rendersBooleanAttributes() {
         var s = new WaDataGrid<>()
                 .setPaginate(true)
                 .setWithoutSortRemoval(true)
@@ -76,8 +72,7 @@ class WaDataGridTest
     }
 
     @Test
-    void omitsFalseBooleans()
-    {
+    void omitsFalseBooleans() {
         var s = new WaDataGrid<>()
                 .setPaginate(false)
                 .setStriped(false)
@@ -91,8 +86,7 @@ class WaDataGridTest
     }
 
     @Test
-    void rendersPropertyBindings()
-    {
+    void rendersPropertyBindings() {
         var s = new WaDataGrid<>()
                 .bindData("rows")
                 .bindColumns("columns")
@@ -118,8 +112,7 @@ class WaDataGridTest
     }
 
     @Test
-    void rendersCssCustomProperties()
-    {
+    void rendersCssCustomProperties() {
         var s = new WaDataGrid<>()
                 .setAccentColor("#2196F3")
                 .setMaxHeight("400px")
@@ -163,8 +156,7 @@ class WaDataGridTest
     }
 
     @Test
-    void rendersAllEvents()
-    {
+    void rendersAllEvents() {
         var s = new WaDataGrid<>()
                 .setSortChangeEvent("onSortChange($event)")
                 .setRowSelectEvent("onRowSelect($event)")
@@ -200,8 +192,7 @@ class WaDataGridTest
     }
 
     @Test
-    void rendersSlots()
-    {
+    void rendersSlots() {
         var s = new WaDataGrid<>()
                 .setEmptySlot(new Div<>().setText("Nothing here"))
                 .setNoResultsSlot(new Div<>().setText("No results"))
@@ -215,8 +206,7 @@ class WaDataGridTest
     }
 
     @Test
-    void columnDtoHoldsValues()
-    {
+    void columnDtoHoldsValues() {
         var column = new WaDataGridColumn()
                 .setId("total")
                 .setField("orderTotal")
@@ -237,4 +227,3 @@ class WaDataGridTest
         assertEquals(120, column.getWidth());
     }
 }
-

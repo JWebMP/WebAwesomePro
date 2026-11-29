@@ -6,28 +6,33 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaToastDataServiceTest
-{
+public class WaToastDataServiceTest {
     @Test
-    public void verifiesServiceMethodsAreExposed()
-    {
+    public void verifiesServiceMethodsAreExposed() {
         var svc = new WaToastDataService<>();
         List<String> methods = svc.methods();
         String all = String.join("\n\n", methods);
         assertTrue(all.contains("setConfig(partial: any"), "setConfig() should be included in generated methods");
         assertTrue(all.contains("show(message: string"), "show() should be included in generated methods");
-        assertTrue(all.contains("showContent(content: TemplateRef<unknown>"), "Rich Angular content should be available to generated clients");
+        assertTrue(
+                all.contains("showContent(content: TemplateRef<unknown>"),
+                "Rich Angular content should be available to generated clients");
         assertTrue(all.contains("update(id: string"), "update() should be included in generated methods");
         assertTrue(all.contains("close(id: string"), "close() should be included in generated methods");
         assertTrue(all.contains("clearAll(): void"), "clearAll() should be included in generated methods");
-        assertTrue(all.contains("remove(id: string"), "remove() compatibility alias should be included in generated methods");
-        assertTrue(all.contains("clear(): void"), "clear() compatibility alias should be included in generated methods");
-        assertEquals("root", svc.providedIn(), "Service should be provided in 'root' scope so toasts are globally available");
+        assertTrue(
+                all.contains("remove(id: string"),
+                "remove() compatibility alias should be included in generated methods");
+        assertTrue(
+                all.contains("clear(): void"), "clear() compatibility alias should be included in generated methods");
+        assertEquals(
+                "root",
+                svc.providedIn(),
+                "Service should be provided in 'root' scope so toasts are globally available");
     }
 
     @Test
-    public void verifyWaToastServiceFieldIsDeclared()
-    {
+    public void verifyWaToastServiceFieldIsDeclared() {
         var svc = new WaToastDataService<>();
         List<String> fields = svc.fields();
         String all = String.join("\n", fields);
@@ -36,8 +41,7 @@ public class WaToastDataServiceTest
     }
 
     @Test
-    public void verifyMethodsDelegateToWaToastService()
-    {
+    public void verifyMethodsDelegateToWaToastService() {
         var svc = new WaToastDataService<>();
         List<String> methods = svc.methods();
         String all = String.join("\n\n", methods);
@@ -51,8 +55,7 @@ public class WaToastDataServiceTest
     }
 
     @Test
-    public void verifyConvenienceHelpersDelegateToShow()
-    {
+    public void verifyConvenienceHelpersDelegateToShow() {
         var svc = new WaToastDataService<>();
         List<String> methods = svc.methods();
         String all = String.join("\n\n", methods);

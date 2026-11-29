@@ -4,8 +4,7 @@ package com.jwebmp.webawesomepro.components.combobox;
  * Auto-capitalize options for WaCombobox.
  * Controls automatic text capitalization behavior.
  */
-public enum AutoCapitalize
-{
+public enum AutoCapitalize {
     Off,
     None,
     On,
@@ -14,9 +13,7 @@ public enum AutoCapitalize
     Characters;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

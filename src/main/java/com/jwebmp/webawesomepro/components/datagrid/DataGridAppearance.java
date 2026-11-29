@@ -5,8 +5,7 @@ package com.jwebmp.webawesomepro.components.datagrid;
  * <p>
  * Introduced with Web Awesome 3.11.0.
  */
-public enum DataGridAppearance
-{
+public enum DataGridAppearance {
     /**
      * Renders the grid with an outer border and cell borders
      */
@@ -18,9 +17,7 @@ public enum DataGridAppearance
     Plain;
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return name().toLowerCase();
     }
 }
-

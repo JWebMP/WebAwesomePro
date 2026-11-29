@@ -6,11 +6,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaComboboxTest
-{
+class WaComboboxTest {
     @Test
-    void rendersBasicComboboxTag()
-    {
+    void rendersBasicComboboxTag() {
         var s = new WaCombobox<>().toString(true);
         System.out.println(s);
 
@@ -19,8 +17,7 @@ class WaComboboxTest
     }
 
     @Test
-    void rendersLabelAndPlaceholder()
-    {
+    void rendersLabelAndPlaceholder() {
         var s = new WaCombobox<>("Search items")
                 .setPlaceholder("Type to search...")
                 .toString(true);
@@ -31,19 +28,15 @@ class WaComboboxTest
     }
 
     @Test
-    void rendersSizeAttribute()
-    {
-        var s = new WaCombobox<>()
-                .setSize(Size.Large)
-                .toString(true);
+    void rendersSizeAttribute() {
+        var s = new WaCombobox<>().setSize(Size.Large).toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("size=\"large\""), "Size large expected");
     }
 
     @Test
-    void rendersBooleanAttributes()
-    {
+    void rendersBooleanAttributes() {
         var s = new WaCombobox<>()
                 .setDisabled(true)
                 .setClearable(true)
@@ -59,8 +52,7 @@ class WaComboboxTest
     }
 
     @Test
-    void omitsFalseBooleans()
-    {
+    void omitsFalseBooleans() {
         var s = new WaCombobox<>()
                 .setDisabled(false)
                 .setClearable(false)
@@ -74,12 +66,8 @@ class WaComboboxTest
     }
 
     @Test
-    void rendersValueAndHint()
-    {
-        var s = new WaCombobox<>()
-                .setValue("opt1")
-                .setHint("Pick one or more")
-                .toString(true);
+    void rendersValueAndHint() {
+        var s = new WaCombobox<>().setValue("opt1").setHint("Pick one or more").toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("value=\"opt1\""), "Value attribute expected");
@@ -87,19 +75,15 @@ class WaComboboxTest
     }
 
     @Test
-    void rendersFormAttribute()
-    {
-        var s = new WaCombobox<>()
-                .setForm("myForm")
-                .toString(true);
+    void rendersFormAttribute() {
+        var s = new WaCombobox<>().setForm("myForm").toString(true);
         System.out.println(s);
 
         assertTrue(s.contains("form=\"myForm\""), "Form attribute expected");
     }
 
     @Test
-    void rendersWithOptions()
-    {
+    void rendersWithOptions() {
         var combo = new WaCombobox<>("Fruit");
         combo.add(new WaSelectOption<>().setValue("apple").setText("Apple"));
         combo.add(new WaSelectOption<>().setValue("banana").setText("Banana"));
@@ -114,8 +98,7 @@ class WaComboboxTest
     }
 
     @Test
-    void rendersAllAttributesTogether()
-    {
+    void rendersAllAttributesTogether() {
         var s = new WaCombobox<>()
                 .setLabel("Tags")
                 .setPlaceholder("Add tags...")
@@ -139,8 +122,7 @@ class WaComboboxTest
     }
 
     @Test
-    void rendersServerLoadingApi()
-    {
+    void rendersServerLoadingApi() {
         var s = new WaCombobox<>()
                 .setServer(true)
                 .setLoading(true)
@@ -167,4 +149,3 @@ class WaComboboxTest
         assertTrue(s.contains("(wa-options-error)=\"handleOptionsError($event)\""));
     }
 }
-

@@ -6,11 +6,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaDatePickerTest
-{
+class WaDatePickerTest {
     @Test
-    void rendersDatePickerWithAttributes()
-    {
+    void rendersDatePickerWithAttributes() {
         Page<?> p = new Page<>();
         WaDatePicker<?> dp = new WaDatePicker<>()
                 .setMode(DatePickerMode.Range)
@@ -37,8 +35,7 @@ class WaDatePickerTest
     }
 
     @Test
-    void rendersBooleanAttributes()
-    {
+    void rendersBooleanAttributes() {
         Page<?> p = new Page<>();
         WaDatePicker<?> dp = new WaDatePicker<>()
                 .setDisabled(true)
@@ -61,14 +58,12 @@ class WaDatePickerTest
      * Checks for the presence of a boolean attribute regardless of whether the engine renders it
      * bare ({@code disabled}) or with an empty value ({@code disabled=""}).
      */
-    private static boolean hasAttr(String html, String name)
-    {
+    private static boolean hasAttr(String html, String name) {
         return html.matches("(?s).*\\s" + java.util.regex.Pattern.quote(name) + "(\\s|>|=).*");
     }
 
     @Test
-    void rendersEventsAndSlots()
-    {
+    void rendersEventsAndSlots() {
         String html = new WaDatePicker<>()
                 .setChangeEvent("onChange($event)")
                 .setFocusDayEvent("onFocusDay($event)")
@@ -85,6 +80,3 @@ class WaDatePickerTest
         assertTrue(html.contains("slot=\"day-2026-06-05\""));
     }
 }
-
-
-

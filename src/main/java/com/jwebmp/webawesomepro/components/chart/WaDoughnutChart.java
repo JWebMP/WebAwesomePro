@@ -12,17 +12,13 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaDoughnutChartDirective", reference = "angular-awesome")
 @NgImportModule("WaDoughnutChartDirective")
-public class WaDoughnutChart<J extends WaDoughnutChart<J>> extends WaChartBase<J>
-{
-    public WaDoughnutChart()
-    {
+public class WaDoughnutChart<J extends WaDoughnutChart<J>> extends WaChartBase<J> {
+    public WaDoughnutChart() {
         super("wa-doughnut-chart");
     }
 
-    public WaDoughnutChart(String label)
-    {
+    public WaDoughnutChart(String label) {
         this();
         setLabel(label);
     }
 }
-

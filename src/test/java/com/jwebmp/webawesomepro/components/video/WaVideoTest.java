@@ -4,11 +4,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaVideoTest
-{
+class WaVideoTest {
     @Test
-    void rendersBasicVideoTag()
-    {
+    void rendersBasicVideoTag() {
         var s = new WaVideo<>().toString(true);
         System.out.println(s);
 
@@ -17,8 +15,7 @@ class WaVideoTest
     }
 
     @Test
-    void rendersSourcePosterAndControls()
-    {
+    void rendersSourcePosterAndControls() {
         var s = new WaVideo<>("https://example.com/movie.mp4")
                 .setPoster("https://example.com/poster.jpg")
                 .setTitle("Demo")
@@ -39,8 +36,7 @@ class WaVideoTest
     }
 
     @Test
-    void rendersBooleanAttributes()
-    {
+    void rendersBooleanAttributes() {
         var s = new WaVideo<>()
                 .setPlaying(true)
                 .setMuted(true)
@@ -60,8 +56,7 @@ class WaVideoTest
     }
 
     @Test
-    void rendersNumericAttributesAndCssProps()
-    {
+    void rendersNumericAttributesAndCssProps() {
         var s = new WaVideo<>()
                 .setVolume(0.5)
                 .setDuration("120")
@@ -81,8 +76,7 @@ class WaVideoTest
     }
 
     @Test
-    void rendersEvents()
-    {
+    void rendersEvents() {
         var s = new WaVideo<>()
                 .setTimeupdateEvent("onTimeUpdate($event)")
                 .setPlayEvent("onPlay()")
@@ -97,4 +91,3 @@ class WaVideoTest
         assertTrue(s.contains("(loadedmetadata)=\"onLoaded($event)\""));
     }
 }
-

@@ -9,26 +9,26 @@ import com.jwebmp.webawesome.components.WebAwesomePageConfigurator;
 import lombok.Getter;
 import lombok.Setter;
 
-@PluginInformation(pluginName = "Web Awesome Pro",
+@PluginInformation(
+        pluginName = "Web Awesome Pro",
         pluginDescription = "Make something awesome with open-source web components",
         pluginUniqueName = "WebAwesomePro",
         pluginVersion = WebAwesomePageConfigurator.WEB_AWESOME_VERSION,
         pluginCategories = "ui,web ui, framework,kit",
-        pluginSubtitle = "Web Awesome is the biggest open-source library of meticulously designed, highly customizable, and framework-agnostic UI components.",
+        pluginSubtitle =
+                "Web Awesome is the biggest open-source library of meticulously designed, highly customizable, and framework-agnostic UI components.",
         pluginSourceUrl = "https://github.com/JWebMP/WebAwesomePro",
         pluginWikiUrl = "https://github.com/JWebMP/WebAwesomePro/wiki",
         pluginGitUrl = "https://github.com/JWebMP/WebAwesomePro",
-/*        pluginIconUrl = "bower_components/waypoints/waypointsicon.jpg",
+        /*        pluginIconUrl = "bower_components/waypoints/waypointsicon.jpg",
         pluginIconImageUrl = "bower_components/waypoints/waypointslogo.jpg",*/
         pluginOriginalHomepage = "https://backers.webawesome.com/docs/installation",
         pluginDownloadUrl = "https://mvnrepository.com/artifact/com.jwebmp.plugins/webawesomepro",
         pluginGroupId = "com.jwebmp.plugins",
         pluginArtifactId = "web-awesome-pro",
         pluginModuleName = "com.jwebmp.webawesomepro",
-        pluginStatus = PluginStatus.DevelopmentStarted
-)
-public class WebAwesomeProPageConfigurator
-        implements IPageConfigurator<WebAwesomeProPageConfigurator> {
+        pluginStatus = PluginStatus.DevelopmentStarted)
+public class WebAwesomeProPageConfigurator implements IPageConfigurator<WebAwesomeProPageConfigurator> {
 
     /**
      * When true, Web Awesome Pro will be installed via npm from the private Cloudsmith registry.
@@ -62,9 +62,11 @@ public class WebAwesomeProPageConfigurator
     @Override
     public IPage<?> configureAngular(IPage<?> page) {
         if (useNpm) {
-            page.getBody().addConfiguration(
-                    AnnotationUtils.getTsDependency("@web.awesome.me/webawesome-pro", WebAwesomePageConfigurator.WEB_AWESOME_VERSION, "webawesome-pro")
-            );
+            page.getBody()
+                    .addConfiguration(AnnotationUtils.getTsDependency(
+                            "@web.awesome.me/webawesome-pro",
+                            WebAwesomePageConfigurator.WEB_AWESOME_VERSION,
+                            "webawesome-pro"));
         }
         return page;
     }
@@ -73,5 +75,4 @@ public class WebAwesomeProPageConfigurator
     public boolean enabled() {
         return true;
     }
-
 }

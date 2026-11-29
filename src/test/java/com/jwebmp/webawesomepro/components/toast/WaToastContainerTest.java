@@ -4,21 +4,17 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class WaToastContainerTest
-{
+public class WaToastContainerTest {
     @Test
-    public void rendersBasicContainer()
-    {
-        var html = new WaToastContainer<>()
-                .toString(true);
+    public void rendersBasicContainer() {
+        var html = new WaToastContainer<>().toString(true);
         System.out.println(html);
 
         assertEquals("<waa-toast-container></waa-toast-container>", html);
     }
 
     @Test
-    public void rendersWithPropsAndBindings()
-    {
+    public void rendersWithPropsAndBindings() {
         var html = new WaToastContainer<>()
                 .setPlacement("bottom-center")
                 .bindPlacement("pos")

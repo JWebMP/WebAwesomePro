@@ -10,12 +10,12 @@ import com.jwebmp.core.base.angular.client.services.interfaces.INgDataType;
  * This exists to enable Angular data service codegen for programmatic toasts.
  */
 @JsonInclude(JsonInclude.Include.NON_EMPTY)
-@JsonAutoDetect(fieldVisibility = JsonAutoDetect.Visibility.ANY,
+@JsonAutoDetect(
+        fieldVisibility = JsonAutoDetect.Visibility.ANY,
         getterVisibility = JsonAutoDetect.Visibility.NONE,
         setterVisibility = JsonAutoDetect.Visibility.NONE)
 @NgDataType
-public class WaToastItem implements INgDataType<WaToastItem>
-{
+public class WaToastItem implements INgDataType<WaToastItem> {
     /**
      * Unique identifier for the toast (uuid).
      */
@@ -68,107 +68,88 @@ public class WaToastItem implements INgDataType<WaToastItem>
      */
     private String padding;
 
-    public String getId()
-    {
+    public String getId() {
         return id;
     }
 
-    public WaToastItem setId(String id)
-    {
+    public WaToastItem setId(String id) {
         this.id = id;
         return this;
     }
 
-    public String getMessage()
-    {
+    public String getMessage() {
         return message;
     }
 
-    public WaToastItem setMessage(String message)
-    {
+    public WaToastItem setMessage(String message) {
         this.message = message;
         return this;
     }
 
-    public String getIcon()
-    {
+    public String getIcon() {
         return icon;
     }
 
-    public WaToastItem setIcon(String icon)
-    {
+    public WaToastItem setIcon(String icon) {
         this.icon = icon;
         return this;
     }
 
-    public String getVariant()
-    {
+    public String getVariant() {
         return variant;
     }
 
-    public WaToastItem setVariant(String variant)
-    {
+    public WaToastItem setVariant(String variant) {
         this.variant = variant;
         return this;
     }
 
-    public String getSize()
-    {
+    public String getSize() {
         return size;
     }
 
-    public WaToastItem setSize(String size)
-    {
+    public WaToastItem setSize(String size) {
         this.size = size;
         return this;
     }
 
-    public String getTitle()
-    {
+    public String getTitle() {
         return title;
     }
 
-    public WaToastItem setTitle(String title)
-    {
+    public WaToastItem setTitle(String title) {
         this.title = title;
         return this;
     }
 
-    public Integer getDuration()
-    {
+    public Integer getDuration() {
         return duration;
     }
 
-    public WaToastItem setDuration(Integer duration)
-    {
+    public WaToastItem setDuration(Integer duration) {
         this.duration = duration;
         return this;
     }
 
-    public Long getCreatedAt()
-    {
+    public Long getCreatedAt() {
         return createdAt;
     }
 
-    public WaToastItem setCreatedAt(Long createdAt)
-    {
+    public WaToastItem setCreatedAt(Long createdAt) {
         this.createdAt = createdAt;
         return this;
     }
 
-    public Boolean getWithIcon()
-    {
+    public Boolean getWithIcon() {
         return withIcon;
     }
 
-    public WaToastItem setWithIcon(Boolean withIcon)
-    {
+    public WaToastItem setWithIcon(Boolean withIcon) {
         this.withIcon = withIcon;
         return this;
     }
 
-    public String getPadding()
-    {
+    public String getPadding() {
         return padding;
     }
 
@@ -178,8 +159,7 @@ public class WaToastItem implements INgDataType<WaToastItem>
      * @param padding A CSS length or Web Awesome space token, e.g. {@code var(--wa-space-m)}
      * @return This toast item
      */
-    public WaToastItem setPadding(String padding)
-    {
+    public WaToastItem setPadding(String padding) {
         this.padding = padding;
         return this;
     }

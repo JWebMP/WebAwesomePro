@@ -22,8 +22,7 @@ import lombok.Getter;
 @NgImportReference(value = "WaDatePickerDirective", reference = "angular-awesome")
 @NgImportModule("WaDatePickerDirective")
 public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
-        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J>
-{
+        implements BorderTokenCapable<J>, SpaceTokenCapable<J>, FocusTokenCapable<J> {
     /**
      * Selection mode ({@code single} or {@code range}).
      */
@@ -154,197 +153,169 @@ public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
     /**
      * Creates a new WaDatePicker component.
      */
-    public WaDatePicker()
-    {
+    public WaDatePicker() {
         setTag("wa-date-picker");
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMode(DatePickerMode mode)
-    {
+    public @org.jspecify.annotations.NonNull J setMode(DatePickerMode mode) {
         this.mode = mode;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setValue(String value)
-    {
+    public @org.jspecify.annotations.NonNull J setValue(String value) {
         this.value = value;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMin(String min)
-    {
+    public @org.jspecify.annotations.NonNull J setMin(String min) {
         this.min = min;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMax(String max)
-    {
+    public @org.jspecify.annotations.NonNull J setMax(String max) {
         this.max = max;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setToday(String today)
-    {
+    public @org.jspecify.annotations.NonNull J setToday(String today) {
         this.today = today;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setFocusedDate(String focusedDate)
-    {
+    public @org.jspecify.annotations.NonNull J setFocusedDate(String focusedDate) {
         this.focusedDate = focusedDate;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setView(DatePickerView view)
-    {
+    public @org.jspecify.annotations.NonNull J setView(DatePickerView view) {
         this.view = view;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMonths(Integer months)
-    {
+    public @org.jspecify.annotations.NonNull J setMonths(Integer months) {
         this.months = months;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setPageBy(DatePickerPageBy pageBy)
-    {
+    public @org.jspecify.annotations.NonNull J setPageBy(DatePickerPageBy pageBy) {
         this.pageBy = pageBy;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setFirstDayOfWeek(String firstDayOfWeek)
-    {
+    public @org.jspecify.annotations.NonNull J setFirstDayOfWeek(String firstDayOfWeek) {
         this.firstDayOfWeek = firstDayOfWeek;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setWithOutsideDays(Boolean withOutsideDays)
-    {
+    public @org.jspecify.annotations.NonNull J setWithOutsideDays(Boolean withOutsideDays) {
         this.withOutsideDays = withOutsideDays;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setWithWeekNumbers(Boolean withWeekNumbers)
-    {
+    public @org.jspecify.annotations.NonNull J setWithWeekNumbers(Boolean withWeekNumbers) {
         this.withWeekNumbers = withWeekNumbers;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setWeekdayFormat(DatePickerWeekdayFormat weekdayFormat)
-    {
+    public @org.jspecify.annotations.NonNull J setWeekdayFormat(DatePickerWeekdayFormat weekdayFormat) {
         this.weekdayFormat = weekdayFormat;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setDisabled(Boolean disabled)
-    {
+    public @org.jspecify.annotations.NonNull J setDisabled(Boolean disabled) {
         this.disabled = disabled;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setReadonly(Boolean readonly)
-    {
+    public @org.jspecify.annotations.NonNull J setReadonly(Boolean readonly) {
         this.readonly = readonly;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setDisabledDates(String disabledDates)
-    {
+    public @org.jspecify.annotations.NonNull J setDisabledDates(String disabledDates) {
         this.disabledDates = disabledDates;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setDisabledDaysOfWeek(String disabledDaysOfWeek)
-    {
+    public @org.jspecify.annotations.NonNull J setDisabledDaysOfWeek(String disabledDaysOfWeek) {
         this.disabledDaysOfWeek = disabledDaysOfWeek;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setDisablePast(Boolean disablePast)
-    {
+    public @org.jspecify.annotations.NonNull J setDisablePast(Boolean disablePast) {
         this.disablePast = disablePast;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setDisableFuture(Boolean disableFuture)
-    {
+    public @org.jspecify.annotations.NonNull J setDisableFuture(Boolean disableFuture) {
         this.disableFuture = disableFuture;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMinRange(String minRange)
-    {
+    public @org.jspecify.annotations.NonNull J setMinRange(String minRange) {
         this.minRange = minRange;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setMaxRange(String maxRange)
-    {
+    public @org.jspecify.annotations.NonNull J setMaxRange(String maxRange) {
         this.maxRange = maxRange;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setSize(DatePickerSize size)
-    {
+    public @org.jspecify.annotations.NonNull J setSize(DatePickerSize size) {
         this.size = size;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setLocale(String locale)
-    {
+    public @org.jspecify.annotations.NonNull J setLocale(String locale) {
         this.locale = locale;
         return (J) this;
     }
 
     // Slots
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setPreviousIcon(IComponentHierarchyBase<?, ?> previousIcon)
-    {
+    public @org.jspecify.annotations.NonNull J setPreviousIcon(IComponentHierarchyBase<?, ?> previousIcon) {
         this.previousIcon = previousIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setNextIcon(IComponentHierarchyBase<?, ?> nextIcon)
-    {
+    public @org.jspecify.annotations.NonNull J setNextIcon(IComponentHierarchyBase<?, ?> nextIcon) {
         this.nextIcon = nextIcon;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setHeader(IComponentHierarchyBase<?, ?> header)
-    {
+    public @org.jspecify.annotations.NonNull J setHeader(IComponentHierarchyBase<?, ?> header) {
         this.header = header;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setFooter(IComponentHierarchyBase<?, ?> footer)
-    {
+    public @org.jspecify.annotations.NonNull J setFooter(IComponentHierarchyBase<?, ?> footer) {
         this.footer = footer;
         return (J) this;
     }
@@ -357,39 +328,33 @@ public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
      * @return This component for chaining
      */
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J addDaySlot(String isoDate, IComponentHierarchyBase<?, ?> component)
-    {
-        component.asAttributeBase()
-                 .addAttribute("slot", "day-" + isoDate);
+    public @org.jspecify.annotations.NonNull J addDaySlot(String isoDate, IComponentHierarchyBase<?, ?> component) {
+        component.asAttributeBase().addAttribute("slot", "day-" + isoDate);
         add(component);
         return (J) this;
     }
 
     // Events
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setInputEvent(String inputEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setInputEvent(String inputEvent) {
         this.inputEvent = inputEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setChangeEvent(String changeEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setChangeEvent(String changeEvent) {
         this.changeEvent = changeEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setFocusDayEvent(String focusDayEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setFocusDayEvent(String focusDayEvent) {
         this.focusDayEvent = focusDayEvent;
         return (J) this;
     }
 
     @SuppressWarnings("unchecked")
-    public @org.jspecify.annotations.NonNull J setViewChangeEvent(String viewChangeEvent)
-    {
+    public @org.jspecify.annotations.NonNull J setViewChangeEvent(String viewChangeEvent) {
         this.viewChangeEvent = viewChangeEvent;
         return (J) this;
     }
@@ -400,8 +365,7 @@ public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J focus()
-    {
+    public J focus() {
         return (J) this;
     }
 
@@ -412,8 +376,7 @@ public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J goToDate(String date)
-    {
+    public J goToDate(String date) {
         return (J) this;
     }
 
@@ -423,8 +386,7 @@ public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J goToToday()
-    {
+    public J goToToday() {
         return (J) this;
     }
 
@@ -434,162 +396,122 @@ public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
      * @return This object for method chaining
      */
     @SuppressWarnings("unchecked")
-    public J clear()
-    {
+    public J clear() {
         return (J) this;
     }
 
     @Override
-    public J bind(String variableName)
-    {
+    public J bind(String variableName) {
         return addAttribute("[(ngModel)]", variableName);
     }
 
     @Override
-    protected void init()
-    {
-        if (!isInitialized())
-        {
-            if (mode != null)
-            {
+    protected void init() {
+        if (!isInitialized()) {
+            if (mode != null) {
                 addAttribute("mode", mode.toString());
             }
-            if (value != null)
-            {
+            if (value != null) {
                 addAttribute("value", value);
             }
-            if (min != null)
-            {
+            if (min != null) {
                 addAttribute("min", min);
             }
-            if (max != null)
-            {
+            if (max != null) {
                 addAttribute("max", max);
             }
-            if (today != null)
-            {
+            if (today != null) {
                 addAttribute("today", today);
             }
-            if (focusedDate != null)
-            {
+            if (focusedDate != null) {
                 addAttribute("focused-date", focusedDate);
             }
-            if (view != null)
-            {
+            if (view != null) {
                 addAttribute("view", view.toString());
             }
-            if (months != null)
-            {
+            if (months != null) {
                 addAttribute("months", months.toString());
             }
-            if (pageBy != null)
-            {
+            if (pageBy != null) {
                 addAttribute("page-by", pageBy.toString());
             }
-            if (firstDayOfWeek != null)
-            {
+            if (firstDayOfWeek != null) {
                 addAttribute("first-day-of-week", firstDayOfWeek);
             }
-            if (weekdayFormat != null)
-            {
+            if (weekdayFormat != null) {
                 addAttribute("weekday-format", weekdayFormat.toString());
             }
-            if (disabledDates != null)
-            {
+            if (disabledDates != null) {
                 addAttribute("disabled-dates", disabledDates);
             }
-            if (disabledDaysOfWeek != null)
-            {
+            if (disabledDaysOfWeek != null) {
                 addAttribute("disabled-days-of-week", disabledDaysOfWeek);
             }
-            if (minRange != null)
-            {
+            if (minRange != null) {
                 addAttribute("min-range", minRange);
             }
-            if (maxRange != null)
-            {
+            if (maxRange != null) {
                 addAttribute("max-range", maxRange);
             }
-            if (size != null)
-            {
+            if (size != null) {
                 addAttribute("size", size.toString());
             }
-            if (locale != null)
-            {
+            if (locale != null) {
                 addAttribute("locale", locale);
             }
 
             // Boolean attributes
-            if (withOutsideDays != null && withOutsideDays)
-            {
+            if (withOutsideDays != null && withOutsideDays) {
                 addAttribute("with-outside-days", "");
             }
-            if (withWeekNumbers != null && withWeekNumbers)
-            {
+            if (withWeekNumbers != null && withWeekNumbers) {
                 addAttribute("with-week-numbers", "");
             }
-            if (disabled != null && disabled)
-            {
+            if (disabled != null && disabled) {
                 addAttribute("disabled", "");
             }
-            if (readonly != null && readonly)
-            {
+            if (readonly != null && readonly) {
                 addAttribute("readonly", "");
             }
-            if (disablePast != null && disablePast)
-            {
+            if (disablePast != null && disablePast) {
                 addAttribute("disable-past", "");
             }
-            if (disableFuture != null && disableFuture)
-            {
+            if (disableFuture != null && disableFuture) {
                 addAttribute("disable-future", "");
             }
 
             // Events
-            if (!Strings.isNullOrEmpty(inputEvent))
-            {
+            if (!Strings.isNullOrEmpty(inputEvent)) {
                 addAttribute("input", inputEvent);
             }
-            if (!Strings.isNullOrEmpty(changeEvent))
-            {
+            if (!Strings.isNullOrEmpty(changeEvent)) {
                 addAttribute("change", changeEvent);
             }
-            if (!Strings.isNullOrEmpty(focusDayEvent))
-            {
+            if (!Strings.isNullOrEmpty(focusDayEvent)) {
                 addAttribute("wa-focus-day", focusDayEvent);
             }
-            if (!Strings.isNullOrEmpty(viewChangeEvent))
-            {
+            if (!Strings.isNullOrEmpty(viewChangeEvent)) {
                 addAttribute("wa-view-change", viewChangeEvent);
             }
 
             // Slots
-            if (previousIcon != null)
-            {
-                previousIcon.asAttributeBase()
-                            .addAttribute("slot", "previous-icon");
+            if (previousIcon != null) {
+                previousIcon.asAttributeBase().addAttribute("slot", "previous-icon");
                 add(previousIcon);
             }
-            if (nextIcon != null)
-            {
-                nextIcon.asAttributeBase()
-                        .addAttribute("slot", "next-icon");
+            if (nextIcon != null) {
+                nextIcon.asAttributeBase().addAttribute("slot", "next-icon");
                 add(nextIcon);
             }
-            if (header != null)
-            {
-                header.asAttributeBase()
-                      .addAttribute("slot", "header");
+            if (header != null) {
+                header.asAttributeBase().addAttribute("slot", "header");
                 add(header);
             }
-            if (footer != null)
-            {
-                footer.asAttributeBase()
-                      .addAttribute("slot", "footer");
+            if (footer != null) {
+                footer.asAttributeBase().addAttribute("slot", "footer");
                 add(footer);
             }
         }
         super.init();
     }
 }
-

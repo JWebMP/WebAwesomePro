@@ -6,11 +6,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaDateInputTest
-{
+class WaDateInputTest {
     @Test
-    void rendersDateInputWithAttributes()
-    {
+    void rendersDateInputWithAttributes() {
         Page<?> p = new Page<>();
         WaDateInput<?> di = new WaDateInput<>("Pick a date")
                 .setValue("2026-06-05")
@@ -42,15 +40,13 @@ class WaDateInputTest
     }
 
     @Test
-    void longFormSizeStaysValid()
-    {
+    void longFormSizeStaysValid() {
         String html = new WaDateInput<>().setSize(DateInputSize.Medium).toString(true);
         assertTrue(html.contains("size=\"medium\""));
     }
 
     @Test
-    void rendersBooleanAttributesAndCssProps()
-    {
+    void rendersBooleanAttributesAndCssProps() {
         Page<?> p = new Page<>();
         WaDateInput<?> di = new WaDateInput<>()
                 .setDisabled(true)
@@ -83,14 +79,12 @@ class WaDateInputTest
      * Checks for the presence of a boolean attribute regardless of whether the engine renders it
      * bare ({@code disabled}) or with an empty value ({@code disabled=""}).
      */
-    private static boolean hasAttr(String html, String name)
-    {
+    private static boolean hasAttr(String html, String name) {
         return html.matches("(?s).*\\s" + java.util.regex.Pattern.quote(name) + "(\\s|>|=).*");
     }
 
     @Test
-    void rendersEventsSlotsAndDaySlot()
-    {
+    void rendersEventsSlotsAndDaySlot() {
         WaIcon<?> clearIcon = new WaIcon<>().setName("xmark");
         String html = new WaDateInput<>()
                 .setInputEvent("onInput($event)")
@@ -111,12 +105,8 @@ class WaDateInputTest
     }
 
     @Test
-    void supportsNgModelBinding()
-    {
+    void supportsNgModelBinding() {
         String html = new WaDateInput<>().bind("selectedDate").toString(true);
         assertTrue(html.contains("[(ngModel)]=\"selectedDate\""));
     }
 }
-
-
-

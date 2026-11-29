@@ -16,12 +16,12 @@ import com.jwebmp.core.base.angular.client.services.interfaces.INgDataType;
  * Introduced with Web Awesome 3.11.0.
  */
 @JsonInclude(JsonInclude.Include.NON_EMPTY)
-@JsonAutoDetect(fieldVisibility = JsonAutoDetect.Visibility.ANY,
+@JsonAutoDetect(
+        fieldVisibility = JsonAutoDetect.Visibility.ANY,
         getterVisibility = JsonAutoDetect.Visibility.NONE,
         setterVisibility = JsonAutoDetect.Visibility.NONE)
 @NgDataType
-public class WaDataGridColumn implements INgDataType<WaDataGridColumn>
-{
+public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
     /**
      * A stable identifier for the column.
      */
@@ -87,101 +87,83 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn>
      */
     private String align;
 
-    public String getId()
-    {
+    public String getId() {
         return id;
     }
 
-    public WaDataGridColumn setId(String id)
-    {
+    public WaDataGridColumn setId(String id) {
         this.id = id;
         return this;
     }
 
-    public String getField()
-    {
+    public String getField() {
         return field;
     }
 
-    public WaDataGridColumn setField(String field)
-    {
+    public WaDataGridColumn setField(String field) {
         this.field = field;
         return this;
     }
 
-    public String getHeader()
-    {
+    public String getHeader() {
         return header;
     }
 
-    public WaDataGridColumn setHeader(String header)
-    {
+    public WaDataGridColumn setHeader(String header) {
         this.header = header;
         return this;
     }
 
-    public Boolean getSortable()
-    {
+    public Boolean getSortable() {
         return sortable;
     }
 
-    public WaDataGridColumn setSortable(Boolean sortable)
-    {
+    public WaDataGridColumn setSortable(Boolean sortable) {
         this.sortable = sortable;
         return this;
     }
 
-    public Boolean getResizable()
-    {
+    public Boolean getResizable() {
         return resizable;
     }
 
-    public WaDataGridColumn setResizable(Boolean resizable)
-    {
+    public WaDataGridColumn setResizable(Boolean resizable) {
         this.resizable = resizable;
         return this;
     }
 
-    public Boolean getPinnable()
-    {
+    public Boolean getPinnable() {
         return pinnable;
     }
 
-    public WaDataGridColumn setPinnable(Boolean pinnable)
-    {
+    public WaDataGridColumn setPinnable(Boolean pinnable) {
         this.pinnable = pinnable;
         return this;
     }
 
-    public Boolean getFilterable()
-    {
+    public Boolean getFilterable() {
         return filterable;
     }
 
-    public WaDataGridColumn setFilterable(Boolean filterable)
-    {
+    public WaDataGridColumn setFilterable(Boolean filterable) {
         this.filterable = filterable;
         return this;
     }
 
-    public Boolean getHidden()
-    {
+    public Boolean getHidden() {
         return hidden;
     }
 
-    public WaDataGridColumn setHidden(Boolean hidden)
-    {
+    public WaDataGridColumn setHidden(Boolean hidden) {
         this.hidden = hidden;
         return this;
     }
 
-    public String getPin()
-    {
+    public String getPin() {
         return pin;
     }
 
-    public WaDataGridColumn setPin(String pin)
-    {
+    public WaDataGridColumn setPin(String pin) {
         this.pin = pin;
         return this;
     }
@@ -192,54 +174,44 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn>
      * @param pin The edge to pin to
      * @return This column
      */
-    public WaDataGridColumn setPin(DataGridColumnPin pin)
-    {
+    public WaDataGridColumn setPin(DataGridColumnPin pin) {
         this.pin = pin == null ? null : pin.toString();
         return this;
     }
 
-    public Integer getWidth()
-    {
+    public Integer getWidth() {
         return width;
     }
 
-    public WaDataGridColumn setWidth(Integer width)
-    {
+    public WaDataGridColumn setWidth(Integer width) {
         this.width = width;
         return this;
     }
 
-    public Integer getMinWidth()
-    {
+    public Integer getMinWidth() {
         return minWidth;
     }
 
-    public WaDataGridColumn setMinWidth(Integer minWidth)
-    {
+    public WaDataGridColumn setMinWidth(Integer minWidth) {
         this.minWidth = minWidth;
         return this;
     }
 
-    public Integer getMaxWidth()
-    {
+    public Integer getMaxWidth() {
         return maxWidth;
     }
 
-    public WaDataGridColumn setMaxWidth(Integer maxWidth)
-    {
+    public WaDataGridColumn setMaxWidth(Integer maxWidth) {
         this.maxWidth = maxWidth;
         return this;
     }
 
-    public String getAlign()
-    {
+    public String getAlign() {
         return align;
     }
 
-    public WaDataGridColumn setAlign(String align)
-    {
+    public WaDataGridColumn setAlign(String align) {
         this.align = align;
         return this;
     }
 }
-

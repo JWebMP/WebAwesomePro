@@ -4,11 +4,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WaVideoPlaylistTest
-{
+class WaVideoPlaylistTest {
     @Test
-    void rendersBasicPlaylistTag()
-    {
+    void rendersBasicPlaylistTag() {
         var s = new WaVideoPlaylist<>().toString(true);
         System.out.println(s);
 
@@ -17,8 +15,7 @@ class WaVideoPlaylistTest
     }
 
     @Test
-    void rendersControlsAndIconLibrary()
-    {
+    void rendersControlsAndIconLibrary() {
         var s = new WaVideoPlaylist<>()
                 .setControls(VideoControls.Standard)
                 .setIconLibrary("system")
@@ -30,8 +27,7 @@ class WaVideoPlaylistTest
     }
 
     @Test
-    void rendersVideoChangeEvent()
-    {
+    void rendersVideoChangeEvent() {
         var s = new WaVideoPlaylist<>()
                 .setVideoChangeEvent("onVideoChange($event)")
                 .toString(true);
@@ -41,8 +37,7 @@ class WaVideoPlaylistTest
     }
 
     @Test
-    void nestsVideoChildren()
-    {
+    void nestsVideoChildren() {
         var s = new WaVideoPlaylist<>()
                 .add(new WaVideo<>("a.mp4"))
                 .add(new WaVideo<>("b.mp4"))
@@ -54,4 +49,3 @@ class WaVideoPlaylistTest
         assertTrue(s.contains("src=\"b.mp4\""));
     }
 }
-

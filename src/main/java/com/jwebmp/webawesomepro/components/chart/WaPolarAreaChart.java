@@ -12,17 +12,13 @@ import lombok.Getter;
 @Getter
 @NgImportReference(value = "WaPolarAreaChartDirective", reference = "angular-awesome")
 @NgImportModule("WaPolarAreaChartDirective")
-public class WaPolarAreaChart<J extends WaPolarAreaChart<J>> extends WaChartBase<J>
-{
-    public WaPolarAreaChart()
-    {
+public class WaPolarAreaChart<J extends WaPolarAreaChart<J>> extends WaChartBase<J> {
+    public WaPolarAreaChart() {
         super("wa-polar-area-chart");
     }
 
-    public WaPolarAreaChart(String label)
-    {
+    public WaPolarAreaChart(String label) {
         this();
         setLabel(label);
     }
 }
-

@@ -17,34 +17,33 @@ import static org.junit.jupiter.api.Assertions.*;
  * to add custom helpers or override behavior. This mirrors how an application
  * would declare its toast service in production code.
  */
-public class WaToastDataServiceExtendExampleTest
-{
+public class WaToastDataServiceExtendExampleTest {
     /**
      * A concrete service used for codegen and testing. In an app, place this in your project and
      * inject it where needed.
      */
     @NgDataService(value = "MyToastService", listenerName = "MyToastService")
-    public static class MyToastDataService extends WaToastDataService<MyToastDataService> implements INgDataService<MyToastDataService>
-    {
+    public static class MyToastDataService extends WaToastDataService<MyToastDataService>
+            implements INgDataService<MyToastDataService> {
         @Override
-        public DynamicData getData(AjaxCall<?> call, AjaxResponse<?> response)
-        {
+        public DynamicData getData(AjaxCall<?> call, AjaxResponse<?> response) {
             // Seed with one example toast so the container can render something immediately
-            return new DynamicData().addData(new WaToastItem()
-                    .setId("seed-example")
-                    .setMessage("Welcome!")
-                    .setVariant("brand")
-                    .setDuration(2000));
+            return new DynamicData()
+                    .addData(new WaToastItem()
+                            .setId("seed-example")
+                            .setMessage("Welcome!")
+                            .setVariant("brand")
+                            .setDuration(2000));
         }
 
         @Override
-        public List<String> methods()
-        {
+        public List<String> methods() {
             // Start with the built-in show/update/close/clearAll + variant helpers
             List<String> list = new ArrayList<>(super.methods());
 
             // Add a custom convenience helper. This gets emitted to the generated TS service.
-            list.add("info(message: string, options: any = {}): string { return this.show(message, { variant: 'neutral', ...options }); }");
+            list.add(
+                    "info(message: string, options: any = {}): string { return this.show(message, { variant: 'neutral', ...options }); }");
 
             // You can add more domain-specific helpers here as needed.
             return list;
@@ -56,8 +55,7 @@ public class WaToastDataServiceExtendExampleTest
     }
 
     @Test
-    public void showsHowToExtendServiceAndAddsCustomHelper()
-    {
+    public void showsHowToExtendServiceAndAddsCustomHelper() {
         MyToastDataService svc = new MyToastDataService();
         List<String> methods = svc.methods();
         String ts = String.join("\n\n", methods);

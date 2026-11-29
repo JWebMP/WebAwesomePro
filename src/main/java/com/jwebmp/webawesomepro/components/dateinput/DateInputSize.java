@@ -6,8 +6,7 @@ package com.jwebmp.webawesomepro.components.dateinput;
  * Both the shorthand ({@code xs}, {@code s}, {@code m}, {@code l}, {@code xl}) and the long forms
  * ({@code small}, {@code medium}, {@code large}) are valid. Default is {@code m}.
  */
-public enum DateInputSize
-{
+public enum DateInputSize {
     Xs("xs"),
     S("s"),
     M("m"),
@@ -19,15 +18,12 @@ public enum DateInputSize
 
     private final String value;
 
-    DateInputSize(String value)
-    {
+    DateInputSize(String value) {
         this.value = value;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }
-

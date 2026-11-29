@@ -31,24 +31,20 @@ import java.util.List;
  */
 @NgDataTypeReference(value = WaDataGridColumn.class, primary = false)
 @NgDataService(value = "WaDataGridDataService", listenerName = "WaDataGridDataService", fetchOnCreate = false)
-public class WaDataGridDataService<J extends WaDataGridDataService<J>> implements INgDataService<J>
-{
+public class WaDataGridDataService<J extends WaDataGridDataService<J>> implements INgDataService<J> {
     @Override
-    public String providedIn()
-    {
+    public String providedIn() {
         // Make the service globally available by default.
         return "root";
     }
 
     @Override
-    public DynamicData getData(AjaxCall<?> call, AjaxResponse<?> response)
-    {
+    public DynamicData getData(AjaxCall<?> call, AjaxResponse<?> response) {
         return null;
     }
 
     @Override
-    public List<String> fields()
-    {
+    public List<String> fields() {
         List<String> fields = new ArrayList<>(INgDataService.super.fields());
         // Bindable arrow function - pass straight into [dataSource] on <wa-data-grid>
         fields.add("readonly dataSource = (request: any = {}) => this.load(request);");
@@ -56,8 +52,7 @@ public class WaDataGridDataService<J extends WaDataGridDataService<J>> implement
     }
 
     @Override
-    public List<String> methods()
-    {
+    public List<String> methods() {
         List<String> list = new ArrayList<>(INgDataService.super.methods());
 
         list.add("""
@@ -86,4 +81,3 @@ public class WaDataGridDataService<J extends WaDataGridDataService<J>> implement
         return list;
     }
 }
-

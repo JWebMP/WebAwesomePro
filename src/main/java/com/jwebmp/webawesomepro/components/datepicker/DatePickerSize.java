@@ -6,8 +6,7 @@ package com.jwebmp.webawesomepro.components.datepicker;
  * Both the shorthand ({@code xs}, {@code s}, {@code m}, {@code l}, {@code xl}) and the long forms
  * ({@code small}, {@code medium}, {@code large}) are valid. Default is {@code m}.
  */
-public enum DatePickerSize
-{
+public enum DatePickerSize {
     Xs("xs"),
     S("s"),
     M("m"),
@@ -19,15 +18,12 @@ public enum DatePickerSize
 
     private final String value;
 
-    DatePickerSize(String value)
-    {
+    DatePickerSize(String value) {
         this.value = value;
     }
 
     @Override
-    public String toString()
-    {
+    public String toString() {
         return value;
     }
 }
-
