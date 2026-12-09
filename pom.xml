@@ -20,7 +20,7 @@
     <version>2.0.3-SNAPSHOT</version>
     <name>WebAwesome Pro</name>
 
-    <description>The JWebMP Implementation for the Web Awesome framework</description>
+    <description>JWebMP wrappers for the Web Awesome Pro components (data grid, combobox, charts, rich text editor, date and file inputs, video, toast); the Pro library is commercial and requires a Web Awesome Pro licence and registry token</description>
     <url>https://github.com/JWebMP/WebAwesomePro</url>
 
     <dependencies>

@@ -87,6 +87,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
      */
     private String align;
 
+    /**
+     * Returns the id property: A stable identifier for the column.
+     *
+     * @return the current id value, or {@code null} if it has not been set
+     */
     public String getId() {
         return id;
     }
@@ -96,6 +101,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the field property: the property on the row object rendered by this column.
+     *
+     * @return the current field value, or {@code null} if it has not been set
+     */
     public String getField() {
         return field;
     }
@@ -105,6 +115,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the header property: the header text rendered for this column.
+     *
+     * @return the current header value, or {@code null} if it has not been set
+     */
     public String getHeader() {
         return header;
     }
@@ -114,6 +129,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the sortable property: whether the column can be sorted.
+     *
+     * @return the current sortable value, or {@code null} if it has not been set
+     */
     public Boolean getSortable() {
         return sortable;
     }
@@ -123,6 +143,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the resizable property: whether the column can be resized.
+     *
+     * @return the current resizable value, or {@code null} if it has not been set
+     */
     public Boolean getResizable() {
         return resizable;
     }
@@ -132,6 +157,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the pinnable property: whether the column can be pinned.
+     *
+     * @return the current pinnable value, or {@code null} if it has not been set
+     */
     public Boolean getPinnable() {
         return pinnable;
     }
@@ -141,6 +171,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the filterable property: whether the column can be filtered.
+     *
+     * @return the current filterable value, or {@code null} if it has not been set
+     */
     public Boolean getFilterable() {
         return filterable;
     }
@@ -150,6 +185,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the hidden property: whether the column is hidden.
+     *
+     * @return the current hidden value, or {@code null} if it has not been set
+     */
     public Boolean getHidden() {
         return hidden;
     }
@@ -179,6 +219,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the width property: the column width in pixels.
+     *
+     * @return the current width value, or {@code null} if it has not been set
+     */
     public Integer getWidth() {
         return width;
     }
@@ -188,6 +233,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the min width property: the minimum column width in pixels.
+     *
+     * @return the current min width value, or {@code null} if it has not been set
+     */
     public Integer getMinWidth() {
         return minWidth;
     }
@@ -197,6 +247,11 @@ public class WaDataGridColumn implements INgDataType<WaDataGridColumn> {
         return this;
     }
 
+    /**
+     * Returns the max width property: the maximum column width in pixels.
+     *
+     * @return the current max width value, or {@code null} if it has not been set
+     */
     public Integer getMaxWidth() {
         return maxWidth;
     }

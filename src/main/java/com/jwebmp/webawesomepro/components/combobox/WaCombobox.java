@@ -269,72 +269,144 @@ public class WaCombobox<J extends WaCombobox<J>> extends DivSimple<J> {
         return (J) this;
     }
 
+    /**
+     * Sets the input value property: the current input text value.
+     *
+     * @param inputValue the current input text value
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setInputValue(String inputValue) {
         this.inputValue = inputValue;
         return (J) this;
     }
 
+    /**
+     * Sets the open property: whether the dropdown is open.
+     *
+     * @param open whether the dropdown is open
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setOpen(Boolean open) {
         this.open = open;
         return (J) this;
     }
 
+    /**
+     * Sets the allow create property: whether to allow creating new options by typing.
+     *
+     * @param allowCreate whether to allow creating new options by typing
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAllowCreate(Boolean allowCreate) {
         this.allowCreate = allowCreate;
         return (J) this;
     }
 
+    /**
+     * Sets the autocapitalize property: controls text auto-capitalization behavior.
+     *
+     * @param autocapitalize controls text auto-capitalization behavior
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutocapitalize(AutoCapitalize autocapitalize) {
         this.autocapitalize = autocapitalize;
         return (J) this;
     }
 
+    /**
+     * Sets the autocorrect property: controls autocorrect behavior (on, off).
+     *
+     * @param autocorrect controls autocorrect behavior (on, off)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutocorrect(String autocorrect) {
         this.autocorrect = autocorrect;
         return (J) this;
     }
 
+    /**
+     * Sets the inputmode property: controls virtual keyboard type on mobile.
+     *
+     * @param inputmode controls virtual keyboard type on mobile
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setInputmode(InputMode inputmode) {
         this.inputmode = inputmode;
         return (J) this;
     }
 
+    /**
+     * Sets the enterkeyhint property: controls the enter key label on the virtual keyboard.
+     *
+     * @param enterkeyhint controls the enter key label on the virtual keyboard
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setEnterkeyhint(EnterKeyHint enterkeyhint) {
         this.enterkeyhint = enterkeyhint;
         return (J) this;
     }
 
+    /**
+     * Sets the spellcheck property: whether spellcheck is enabled for the input.
+     *
+     * @param spellcheck whether spellcheck is enabled for the input
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSpellcheck(Boolean spellcheck) {
         this.spellcheck = spellcheck;
         return (J) this;
     }
 
+    /**
+     * Sets the create event property: event handler for when a new option is created via allowCreate.
+     *
+     * @param createEvent event handler for when a new option is created via allowCreate
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCreateEvent(String createEvent) {
         this.createEvent = createEvent;
         return (J) this;
     }
 
+    /**
+     * Sets the server property: enables event-driven server mode without a data-source callback.
+     *
+     * @param server enables event-driven server mode without a data-source callback
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setServer(Boolean server) {
         this.server = server;
         return (J) this;
     }
 
+    /**
+     * Sets the loading property: indicates that a server options request is pending.
+     *
+     * @param loading indicates that a server options request is pending
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLoading(Boolean loading) {
         this.loading = loading;
         return (J) this;
     }
 
+    /**
+     * Sets the filter debounce property: delay in milliseconds before a server request is made for typed input.
+     *
+     * @param filterDebounce delay in milliseconds before a server request is made for typed input
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFilterDebounce(Integer filterDebounce) {
         this.filterDebounce = filterDebounce;

@@ -48,12 +48,24 @@ public class WaVideoPlaylist<J extends WaVideoPlaylist<J>> extends DivSimple<J> 
         return (J) this;
     }
 
+    /**
+     * Sets the icon library property: icon library used for placeholder icons.
+     *
+     * @param iconLibrary icon library used for placeholder icons
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIconLibrary(String iconLibrary) {
         this.iconLibrary = iconLibrary;
         return (J) this;
     }
 
+    /**
+     * Sets the video change event property: event handler for when the active video changes.
+     *
+     * @param videoChangeEvent event handler for when the active video changes
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setVideoChangeEvent(String videoChangeEvent) {
         this.videoChangeEvent = videoChangeEvent;

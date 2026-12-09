@@ -43,6 +43,12 @@ public class WaToastContainer<J extends WaToastContainer<J>> extends DivSimple<J
      */
     private String placement;
 
+    /**
+     * Sets the placement property: placement of the container on the screen. Supported values: top-start, top-center, top-end, bottom-start, bottom-center, bottom-end.
+     *
+     * @param placement placement of the container on the screen. Supported values: top-start, top-center, top-end, bottom-start, bottom-center, bottom-end
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlacement(String placement) {
         this.placement = placement;

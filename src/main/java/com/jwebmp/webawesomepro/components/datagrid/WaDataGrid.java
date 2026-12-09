@@ -228,114 +228,228 @@ public class WaDataGrid<J extends WaDataGrid<J>> extends DivSimple<J>
     // Attribute setters
     // ---------------------------------------------------------------------
 
+    /**
+     * Sets the row key property: the row property used as the unique row identifier.
+     *
+     * @param rowKey the row property used as the unique row identifier
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setRowKey(String rowKey) {
         this.rowKey = rowKey;
         return (J) this;
     }
 
+    /**
+     * Sets the selectable property: the row selection mode.
+     *
+     * @param selectable the row selection mode
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSelectable(DataGridSelectable selectable) {
         this.selectable = selectable;
         return (J) this;
     }
 
+    /**
+     * Sets the label property: the accessible label for the grid.
+     *
+     * @param label the accessible label for the grid
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLabel(String label) {
         this.label = label;
         return (J) this;
     }
 
+    /**
+     * Sets the appearance property: the visual appearance of the grid.
+     *
+     * @param appearance the visual appearance of the grid
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAppearance(DataGridAppearance appearance) {
         this.appearance = appearance;
         return (J) this;
     }
 
+    /**
+     * Sets the size property: the component size.
+     *
+     * @param size the component size
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSize(Size size) {
         this.size = size;
         return (J) this;
     }
 
+    /**
+     * Sets the page size property: the number of rows rendered per page when pagination is active.
+     *
+     * @param pageSize the number of rows rendered per page when pagination is active
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPageSize(Integer pageSize) {
         this.pageSize = pageSize;
         return (J) this;
     }
 
+    /**
+     * Sets the max multi sort property: the maximum number of columns that may participate in a multi column sort.
+     *
+     * @param maxMultiSort the maximum number of columns that may participate in a multi column sort
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMaxMultiSort(Integer maxMultiSort) {
         this.maxMultiSort = maxMultiSort;
         return (J) this;
     }
 
+    /**
+     * Sets the filter debounce property: the debounce, in milliseconds, applied to filter input.
+     *
+     * @param filterDebounce the debounce, in milliseconds, applied to filter input
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFilterDebounce(Integer filterDebounce) {
         this.filterDebounce = filterDebounce;
         return (J) this;
     }
 
+    /**
+     * Sets the paginate property: enables the built in pagination control.
+     *
+     * @param paginate enables the built in pagination control
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPaginate(Boolean paginate) {
         this.paginate = paginate;
         return (J) this;
     }
 
+    /**
+     * Sets the without sort removal property: prevents a sort from cycling back to "unsorted".
+     *
+     * @param withoutSortRemoval prevents a sort from cycling back to "unsorted"
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithoutSortRemoval(Boolean withoutSortRemoval) {
         this.withoutSortRemoval = withoutSortRemoval;
         return (J) this;
     }
 
+    /**
+     * Sets the sort desc first property: starts the sort cycle in descending order.
+     *
+     * @param sortDescFirst starts the sort cycle in descending order
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSortDescFirst(Boolean sortDescFirst) {
         this.sortDescFirst = sortDescFirst;
         return (J) this;
     }
 
+    /**
+     * Sets the with search property: renders the global search field.
+     *
+     * @param withSearch renders the global search field
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithSearch(Boolean withSearch) {
         this.withSearch = withSearch;
         return (J) this;
     }
 
+    /**
+     * Sets the resizable property: allows columns to be resized.
+     *
+     * @param resizable allows columns to be resized
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setResizable(Boolean resizable) {
         this.resizable = resizable;
         return (J) this;
     }
 
+    /**
+     * Sets the reorderable property: allows columns to be reordered.
+     *
+     * @param reorderable allows columns to be reordered
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setReorderable(Boolean reorderable) {
         this.reorderable = reorderable;
         return (J) this;
     }
 
+    /**
+     * Sets the pinnable property: allows columns to be pinned.
+     *
+     * @param pinnable allows columns to be pinned
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPinnable(Boolean pinnable) {
         this.pinnable = pinnable;
         return (J) this;
     }
 
+    /**
+     * Sets the with column menu property: renders the per column menu.
+     *
+     * @param withColumnMenu renders the per column menu
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithColumnMenu(Boolean withColumnMenu) {
         this.withColumnMenu = withColumnMenu;
         return (J) this;
     }
 
+    /**
+     * Sets the with columns menu property: renders the columns visibility menu.
+     *
+     * @param withColumnsMenu renders the columns visibility menu
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setWithColumnsMenu(Boolean withColumnsMenu) {
         this.withColumnsMenu = withColumnsMenu;
         return (J) this;
     }
 
+    /**
+     * Sets the striped property: renders alternating row backgrounds.
+     *
+     * @param striped renders alternating row backgrounds
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setStriped(Boolean striped) {
         this.striped = striped;
         return (J) this;
     }
 
+    /**
+     * Sets the filter from leaf rows property: applies filters against leaf rows when using tree data.
+     *
+     * @param filterFromLeafRows applies filters against leaf rows when using tree data
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setFilterFromLeafRows(Boolean filterFromLeafRows) {
         this.filterFromLeafRows = filterFromLeafRows;

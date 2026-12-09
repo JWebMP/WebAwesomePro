@@ -149,102 +149,204 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J> {
         this.src = src;
     }
 
+    /**
+     * Sets the controls property: the video's controls preset.
+     *
+     * @param controls the video's controls preset
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setControls(VideoControls controls) {
         this.controls = controls;
         return (J) this;
     }
 
+    /**
+     * Sets the thumbnails property: A URL pointing to a WebVTT file for timeline thumbnail previews.
+     *
+     * @param thumbnails A URL pointing to a WebVTT file for timeline thumbnail previews
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setThumbnails(String thumbnails) {
         this.thumbnails = thumbnails;
         return (J) this;
     }
 
+    /**
+     * Sets the src property: the URL of the video source.
+     *
+     * @param src the URL of the video source
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setSrc(String src) {
         this.src = src;
         return (J) this;
     }
 
+    /**
+     * Sets the poster property: poster image URL.
+     *
+     * @param poster poster image URL
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPoster(String poster) {
         this.poster = poster;
         return (J) this;
     }
 
+    /**
+     * Sets the title property: the video's title.
+     *
+     * @param title the video's title
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setTitle(String title) {
         this.title = title;
         return (J) this;
     }
 
+    /**
+     * Sets the playing property: whether the video is currently playing.
+     *
+     * @param playing whether the video is currently playing
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPlaying(Boolean playing) {
         this.playing = playing;
         return (J) this;
     }
 
+    /**
+     * Sets the muted property: whether the video is muted.
+     *
+     * @param muted whether the video is muted
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setMuted(Boolean muted) {
         this.muted = muted;
         return (J) this;
     }
 
+    /**
+     * Sets the volume property: the video's volume (0-1).
+     *
+     * @param volume the video's volume (0-1)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setVolume(String volume) {
         this.volume = volume;
         return (J) this;
     }
 
+    /**
+     * Sets the volume property: the video's volume (0-1).
+     *
+     * @param volume the video's volume (0-1)
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setVolume(double volume) {
         this.volume = String.valueOf(volume);
         return (J) this;
     }
 
+    /**
+     * Sets the duration property: the total duration of the video in seconds.
+     *
+     * @param duration the total duration of the video in seconds
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setDuration(String duration) {
         this.duration = duration;
         return (J) this;
     }
 
+    /**
+     * Sets the current time property: the current playback position in seconds.
+     *
+     * @param currentTime the current playback position in seconds
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setCurrentTime(String currentTime) {
         this.currentTime = currentTime;
         return (J) this;
     }
 
+    /**
+     * Sets the autoplay property: enables autoplay when the component connects.
+     *
+     * @param autoplay enables autoplay when the component connects
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutoplay(Boolean autoplay) {
         this.autoplay = autoplay;
         return (J) this;
     }
 
+    /**
+     * Sets the loop property: loops the video when playback ends.
+     *
+     * @param loop loops the video when playback ends
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setLoop(Boolean loop) {
         this.loop = loop;
         return (J) this;
     }
 
+    /**
+     * Sets the autoplay muted property: enables autoplay in a muted state.
+     *
+     * @param autoplayMuted enables autoplay in a muted state
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutoplayMuted(Boolean autoplayMuted) {
         this.autoplayMuted = autoplayMuted;
         return (J) this;
     }
 
+    /**
+     * Sets the autoplay on visible property: automatically resumes playback when scrolled back into view.
+     *
+     * @param autoplayOnVisible automatically resumes playback when scrolled back into view
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setAutoplayOnVisible(Boolean autoplayOnVisible) {
         this.autoplayOnVisible = autoplayOnVisible;
         return (J) this;
     }
 
+    /**
+     * Sets the preload property: controls how the browser preloads the video.
+     *
+     * @param preload controls how the browser preloads the video
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setPreload(VideoPreload preload) {
         this.preload = preload;
         return (J) this;
     }
 
+    /**
+     * Sets the icon library property: icon library used for all built-in control icons.
+     *
+     * @param iconLibrary icon library used for all built-in control icons
+     * @return this component for fluent chaining
+     */
     @SuppressWarnings("unchecked")
     public J setIconLibrary(String iconLibrary) {
         this.iconLibrary = iconLibrary;

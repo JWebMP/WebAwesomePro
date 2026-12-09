@@ -68,6 +68,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
      */
     private String padding;
 
+    /**
+     * Returns the id property: unique identifier for the toast (uuid).
+     *
+     * @return the current id value, or {@code null} if it has not been set
+     */
     public String getId() {
         return id;
     }
@@ -77,6 +82,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
         return this;
     }
 
+    /**
+     * Returns the message property: message/body to display in the toast.
+     *
+     * @return the current message value, or {@code null} if it has not been set
+     */
     public String getMessage() {
         return message;
     }
@@ -86,6 +96,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
         return this;
     }
 
+    /**
+     * Returns the icon property: optional icon name for the icon slot; null uses the variant default.
+     *
+     * @return the current icon value, or {@code null} if it has not been set
+     */
     public String getIcon() {
         return icon;
     }
@@ -95,6 +110,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
         return this;
     }
 
+    /**
+     * Returns the variant property: visual variant (brand, neutral, success, warning, danger).
+     *
+     * @return the current variant value, or {@code null} if it has not been set
+     */
     public String getVariant() {
         return variant;
     }
@@ -104,6 +124,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
         return this;
     }
 
+    /**
+     * Returns the size property: size variant (small, medium, large).
+     *
+     * @return the current size value, or {@code null} if it has not been set
+     */
     public String getSize() {
         return size;
     }
@@ -113,6 +138,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
         return this;
     }
 
+    /**
+     * Returns the title property: optional title shown above the message.
+     *
+     * @return the current title value, or {@code null} if it has not been set
+     */
     public String getTitle() {
         return title;
     }
@@ -122,6 +152,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
         return this;
     }
 
+    /**
+     * Returns the duration property: duration in ms before auto-dismiss. 0 or negative = sticky.
+     *
+     * @return the current duration value, or {@code null} if it has not been set
+     */
     public Integer getDuration() {
         return duration;
     }
@@ -131,6 +166,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
         return this;
     }
 
+    /**
+     * Returns the created at property: creation timestamp (epoch millis).
+     *
+     * @return the current created at value, or {@code null} if it has not been set
+     */
     public Long getCreatedAt() {
         return createdAt;
     }
@@ -140,6 +180,11 @@ public class WaToastItem implements INgDataType<WaToastItem> {
         return this;
     }
 
+    /**
+     * Returns the with icon property: SSR boolean — renders with-icon attribute when truthy.
+     *
+     * @return the current with icon value, or {@code null} if it has not been set
+     */
     public Boolean getWithIcon() {
         return withIcon;
     }

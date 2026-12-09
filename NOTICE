@@ -3,4 +3,17 @@ Copyright (c) JWebMP contributors
 
 This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
-This plugin declares no third-party npm library of its own.
+This plugin contains only JWebMP wrapper code. It does not contain, redistribute or declare by default
+any Web Awesome Pro code.
+
+  Web Awesome Pro (@web.awesome.me/webawesome-pro) - commercial, NOT open source -
+  https://webawesome.com/pro
+  A separate Web Awesome Pro licence (subscription) is REQUIRED to use the components wrapped by this
+  plugin (for example wa-data-grid, wa-combobox, wa-chart, wa-rich-text-editor, wa-video, wa-date-picker).
+  The package is served from a private Cloudsmith npm registry. When
+  WebAwesomeProPageConfigurator.setUseNpm(true) is used, the generated .npmrc authenticates with the
+  token supplied via setNpmToken(...) or the WEBAWESOME_NPM_TOKEN environment variable. Never commit that
+  token. The licence terms of Font Awesome Pro (font-awesome-pro plugin) also apply.
+
+The open-source Web Awesome core library and angular-awesome are attributed in the NOTICE of the
+web-awesome plugin, on which this plugin depends.
