@@ -29,11 +29,11 @@ public class WaRichTextEditor<J extends WaRichTextEditor<J>> extends WaElement<J
     }
 
     public J setWithLabel(Boolean value) {
-        return booleanAttribute("with-label", value);
+        return reflectedInput("with-label", "withLabel", value);
     }
 
     public J setWithHint(Boolean value) {
-        return booleanAttribute("with-hint", value);
+        return reflectedInput("with-hint", "withHint", value);
     }
 
     public J setPlaceholder(String value) {
@@ -61,7 +61,7 @@ public class WaRichTextEditor<J extends WaRichTextEditor<J>> extends WaElement<J
     }
 
     public J setWithCount(Boolean value) {
-        return booleanAttribute("with-count", value);
+        return reflectedInput("with-count", "withCount", value);
     }
 
     public J setToolbar(String value) {
@@ -69,47 +69,47 @@ public class WaRichTextEditor<J extends WaRichTextEditor<J>> extends WaElement<J
     }
 
     public J setToolbarPlacement(RichTextEditorToolbarPlacement value) {
-        return attribute("toolbar-placement", value);
+        return reflectedInput("toolbar-placement", "toolbarPlacement", value);
     }
 
     public J setIconLibrary(String value) {
-        return attribute("icon-library", value);
+        return reflectedInput("icon-library", "iconLibrary", value);
     }
 
     public J setDisabledFeatures(String value) {
-        return attribute("disabled-features", value);
+        return reflectedInput("disabled-features", "disabledFeatures", value);
     }
 
     public J setHeadingLevels(String value) {
-        return attribute("heading-levels", value);
+        return reflectedInput("heading-levels", "headingLevels", value);
     }
 
     public J setTextColors(String value) {
-        return attribute("text-colors", value);
+        return reflectedInput("text-colors", "textColors", value);
     }
 
     public J setHighlightColors(String value) {
-        return attribute("highlight-colors", value);
+        return reflectedInput("highlight-colors", "highlightColors", value);
     }
 
     public J setLinkTarget(String value) {
-        return attribute("link-target", value);
+        return reflectedInput("link-target", "linkTarget", value);
     }
 
     public J setLinkRel(String value) {
-        return attribute("link-rel", value);
+        return reflectedInput("link-rel", "linkRel", value);
     }
 
     public J setWithoutSmartPunctuation(Boolean value) {
-        return booleanAttribute("without-smart-punctuation", value);
+        return reflectedInput("without-smart-punctuation", "withoutSmartPunctuation", value);
     }
 
     public J setWithoutMarkdownShortcuts(Boolean value) {
-        return booleanAttribute("without-markdown-shortcuts", value);
+        return reflectedInput("without-markdown-shortcuts", "withoutMarkdownShortcuts", value);
     }
 
     public J setWithoutAutolink(Boolean value) {
-        return booleanAttribute("without-autolink", value);
+        return reflectedInput("without-autolink", "withoutAutolink", value);
     }
 
     public J setAutocapitalize(String value) {
@@ -405,4 +405,27 @@ public class WaRichTextEditor<J extends WaRichTextEditor<J>> extends WaElement<J
     public String dirty() {
         return clientElement() + ".dirty";
     }
+
+    public String checkValidity() { return WaTemplate.call(this, "checkValidity"); }
+    public String reportValidity() { return WaTemplate.call(this, "reportValidity"); }
+    public String validationMessage() { return clientElement() + ".validationMessage"; }
+    public String validity() { return clientElement() + ".validity"; }
+    public String runCommandWithOptions(String command, EditorTypes.Options options) {
+        return runCommand(command, options.expression());
+    }
+
+    /** The selected dropdown item is available as $event.detail.item on the native event. */
+    public J addTableAction(com.jwebmp.webawesome.components.button.WaDropdownItem<?> action) {
+        return addSlot("table-actions", action);
+    }
+
+    public J onTableSelect(String handler) { return event("waSelect", handler); }
+
+    public String insertTable(int rows, int columns) {
+        return runCommandWithOptions("table", new EditorTypes.Options().rows(rows).columns(columns));
+    }
+
+    public String selectTableRow() { return runCommand("table-select-row"); }
+    public String selectTableColumn() { return runCommand("table-select-column"); }
+    public String resetTableColumnWidths() { return runCommand("table-reset-column-widths"); }
 }

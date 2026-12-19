@@ -96,10 +96,10 @@ class WaDateInputTest {
                 .toString(true);
         System.out.println(html);
 
-        assertTrue(html.contains("input=\"onInput($event)\""));
-        assertTrue(html.contains("wa-clear=\"onClear()\""));
-        assertTrue(html.contains("wa-after-hide=\"onAfterHide()\""));
-        assertTrue(html.contains("wa-invalid=\"onInvalid($event)\""));
+        assertTrue(html.contains("(input)=\"onInput($event)\""));
+        assertTrue(html.contains("(wa-clear)=\"onClear()\""));
+        assertTrue(html.contains("(wa-after-hide)=\"onAfterHide()\""));
+        assertTrue(html.contains("(wa-invalid)=\"onInvalid($event)\""));
         assertTrue(html.contains("slot=\"clear-icon\""));
         assertTrue(html.contains("slot=\"day-2026-06-05\""));
     }

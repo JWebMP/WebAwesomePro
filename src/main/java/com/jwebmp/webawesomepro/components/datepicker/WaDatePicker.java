@@ -402,6 +402,7 @@ public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
 
     @Override
     public J bind(String variableName) {
+        com.jwebmp.webawesome.components.WaTemplate.forms(this);
         return addAttribute("[(ngModel)]", variableName);
     }
 
@@ -482,16 +483,16 @@ public class WaDatePicker<J extends WaDatePicker<J>> extends DivSimple<J>
 
             // Events
             if (!Strings.isNullOrEmpty(inputEvent)) {
-                addAttribute("input", inputEvent);
+                addAttribute("(input)", inputEvent);
             }
             if (!Strings.isNullOrEmpty(changeEvent)) {
-                addAttribute("change", changeEvent);
+                addAttribute("(change)", changeEvent);
             }
             if (!Strings.isNullOrEmpty(focusDayEvent)) {
-                addAttribute("wa-focus-day", focusDayEvent);
+                addAttribute("(wa-focus-day)", focusDayEvent);
             }
             if (!Strings.isNullOrEmpty(viewChangeEvent)) {
-                addAttribute("wa-view-change", viewChangeEvent);
+                addAttribute("(wa-view-change)", viewChangeEvent);
             }
 
             // Slots

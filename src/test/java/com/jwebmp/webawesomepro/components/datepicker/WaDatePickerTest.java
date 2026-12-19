@@ -73,9 +73,9 @@ class WaDatePickerTest {
                 .toString(true);
         System.out.println(html);
 
-        assertTrue(html.contains("change=\"onChange($event)\""));
-        assertTrue(html.contains("wa-focus-day=\"onFocusDay($event)\""));
-        assertTrue(html.contains("wa-view-change=\"onViewChange($event)\""));
+        assertTrue(html.contains("(change)=\"onChange($event)\""));
+        assertTrue(html.contains("(wa-focus-day)=\"onFocusDay($event)\""));
+        assertTrue(html.contains("(wa-view-change)=\"onViewChange($event)\""));
         assertTrue(html.contains("slot=\"header\""));
         assertTrue(html.contains("slot=\"day-2026-06-05\""));
     }

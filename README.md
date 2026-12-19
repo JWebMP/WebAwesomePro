@@ -1,6 +1,5 @@
 # WebAwesome Pro – JWebMP Plugin
 
-**Status:** Phase 2 Complete ✅ (WaPage Component with 18 sub-components, full test suite)  
 **License:** Apache 2  
 **Java:** 25 LTS | **Build:** Maven | **Frameworks:** JWebMP, WebAwesome, Angular, Guiced
 
@@ -8,11 +7,13 @@
 
 ## Overview
 
-WebAwesome Pro is a **JWebMP plugin module** that provides seamless Angular directive wrappers and integration for the WebAwesome open-source web components library. It enables developers to compose rich, responsive layouts and component-based UIs within the JWebMP ecosystem.
+WebAwesome Pro is a **JWebMP plugin module** that provides seamless Angular directive wrappers and integration for the licensed Web Awesome Pro distribution. It enables developers to compose rich, responsive layouts and component-based UIs within the JWebMP ecosystem.
 
-### Web Awesome Pro 3.15.0
+### Web Awesome Pro 3.16.0
 
-The Core plugin generates the `angular-awesome@3.15.0` dependency. For licensed npm use, call `WebAwesomeProPageConfigurator.setUseNpm(true)` to request `@web.awesome.me/webawesome-pro@3.15.0` from the configured Cloudsmith registry. Set `WEBAWESOME_NPM_TOKEN` or pass a token using `setNpmToken`. Serve the licensed browser distribution at the Core configurator’s `basePath` or use the project’s configured Web Awesome kit. Keep the runtime and styles on the same version.
+[Editor, video and toast examples](docs/webawesome-3.16-examples.md) · [Angular and browser verification](src/test/angular/README.md)
+
+The Core plugin generates the `angular-awesome@3.16.0` dependency. For licensed npm use, call `WebAwesomeProPageConfigurator.setUseNpm(true)` to request `@web.awesome.me/webawesome-pro@3.16.0` from the configured Cloudsmith registry. Set `WEBAWESOME_NPM_TOKEN` or pass a token using `setNpmToken`. Serve the licensed browser distribution at the Core configurator’s `basePath` or use the project’s configured Web Awesome kit. Keep the runtime and styles on the same version.
 
 `WaRichTextEditor` supports HTML and Markdown, Angular forms, direct value binding, native form reset values, plain-text validation, toolbar commands, and client-side swatches and providers. See the [Java examples](docs/webawesome-3.15-examples.md) and [editor rules](rules/generative/frontend/jwebmp/webawesomepro/rich-text-editor.rules.md). For calendar slots and CSS parts, see the [date-picker rules](rules/generative/frontend/jwebmp/webawesomepro/date-picker.rules.md).
 
@@ -20,43 +21,6 @@ The Core plugin generates the `angular-awesome@3.15.0` dependency. For licensed 
 - 🏗️ **[Architecture Docs](docs/architecture/README.md)** – C4 diagrams, sequences, ERD
 - 📚 **[WebAwesome Docs](https://webawesome.com/)** – Official WebAwesome documentation
 - 🔗 **[JWebMP Home](https://jwebmp.com/)** – JWebMP framework documentation
-
----
-
-## Phase 2: WaPage Component ✅ (Complete)
-
-✅ **Complete:**
-- **WaPage component** (18 sub-components total)
-  - 11 layout containers (Banner, Header, Navigation, Main, Aside, Footer, etc.)
-  - 7 control components (SkipToContent, Menu, Toggle, DialogWrapper, etc.)
-- **Component test suite** (13 comprehensive JUnit 5 tests)
-  - Component initialization tests (9 tests)
-  - Integration test (1 test)
-  - Full demonstration test (1 test)
-  - Angular property binding tests (1 test)
-  - Navigation control tests (1 test)
-- **Angular integration** (via angular-awesome library)
-  - @NgImportReference and @NgImportModule annotations
-  - Property binding support (12 binding methods)
-  - CRTP fluent API for method chaining
-  - Slot projection with semantic HTML (18 slots)
-- **Documentation**
-  - Architecture diagrams updated
-
-⏳ **Pending (Phase 3):**
-- Additional enterprise component wrappers (to be identified and prioritized)
-- Component-specific test suites
-- Enhanced documentation
-
----
-
-## Phase 1: Foundation ✅ (Complete)
-
-✅ **Complete:**
-- Architecture documentation (C4 Context, Container, Component diagrams)
-- Sequence diagrams (page load, navigation toggle)
-- Entity Relationship Diagram (ERD)
-- Project documentation and guidelines
 
 ---
 
@@ -71,6 +35,8 @@ The Core plugin generates the `angular-awesome@3.15.0` dependency. For licensed 
 - ✅ **Comprehensive Documentation** (docs-as-code, C4 architecture, guides)
 
 ---
+
+[Read the 3.16 verification report](docs/verification-3.16.md)
 
 ## Getting Started
 
@@ -144,18 +110,7 @@ WebAwesome Pro provides comprehensive Java wrappers for WebAwesome components.
 
 ### Available Components
 
-**Phase 2 Components** (✅ Complete):
-- WaPage – Primary layout container with 18 sub-components
-- WaPageHeader – Main page header
-- And 9 more layout and control components
-
-**Phase 3 Components** (⏳ Planned):
-- WaInput – Form input field
-- WaSelect – Dropdown select
-- WaButton – Action button
-- WaCluster – Horizontal layout
-- WaStack – Vertical layout
-- WaIconButton – Icon-only button
+See the [99-tag ownership matrix](docs/compatibility-3.16.md). WaPage belongs to the standard module. The Pro module supplies the editor, chart family, data grid, video, toasts and premium form controls.
 
 ### Component Usage
 
@@ -210,34 +165,6 @@ This project uses **enforced Prompt Language Alignment** for AI systems. Use the
 
 ---
 
-## Phases & Roadmap
-
-### Phase 1: Foundation ✅ (Current)
-- Architecture documentation and diagrams
-- Project documentation and component rules
-- Skeleton implementations of configurators and inclusion modules
-
-### Phase 2: Core Components (Next)
-- WaPageDirective (primary layout component)
-- WaButtonDirective, WaInputDirective, WaSelectDirective
-- Layout directives (WaCluster, WaStack)
-- Component-specific tests
-- Documentation updates with component examples
-
-### Phase 3: Advanced Features (Future)
-- Font Awesome Pro integration
-- Theming & CSS custom property binding guide
-- Reactive forms integration guide
-- Additional component wrappers as needed
-
-### Phase 4: Production Release (Future)
-- Full test coverage (Jacoco 80%+)
-- Javadoc for all public classes
-- GitHub Actions CI/CD pipeline
-- Release to Maven Central
-
----
-
 ## Contributing
 
 ### Before Writing Code
@@ -284,4 +211,3 @@ For questions or issues:
 ---
 
 **Last Updated:** December 2, 2025  
-**Status:** Phase 1 Complete (Architecture & Foundations)

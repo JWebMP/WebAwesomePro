@@ -92,7 +92,7 @@ class WaRichTextEditorTest {
             var dependencies = npm.getBody().getConfigurations(TsDependency.class, false);
             assertTrue(dependencies.stream()
                     .anyMatch(dep -> dep.value().equals("@web.awesome.me/webawesome-pro")
-                            && dep.version().equals("3.15.0")));
+                            && dep.version().equals("3.16.0")));
             assertTrue(registry.lines()
                     .contains("@web.awesome.me:registry=https://npm.cloudsmith.io/fortawesome/webawesome-pro/"));
             assertTrue(registry.lines()
@@ -101,5 +101,27 @@ class WaRichTextEditorTest {
             WebAwesomeProPageConfigurator.setUseNpm(previous);
             WebAwesomeProPageConfigurator.setNpmToken(previousToken);
         }
+    }
+
+    @Test
+    void commandOptionsAreExpressions() {
+        var editor = new WaRichTextEditor<>();
+        var command = editor.runCommandWithOptions("image", new EditorTypes.Options()
+                .src("/img.png").alt("Tom's").width(400).caption(true));
+        assertTrue(command.contains("width: 400") && command.contains("caption: true"), command);
+        assertFalse(command.contains("Tom's"));
+        assertTrue(editor.reportValidity().endsWith(".reportValidity()"));
+    }
+
+    @Test void tableActionsAndCommands() {
+        var editor = new WaRichTextEditor<>().addTableAction(
+                new com.jwebmp.webawesome.components.button.WaDropdownItem<>("Review"))
+                .onTableSelect("select($event)");
+        assertTrue(editor.insertTable(2, 3).contains("rows: 2, columns: 3"));
+        assertTrue(editor.selectTableColumn().contains("table-select-column"));
+        assertTrue(editor.selectTableRow().contains("table-select-row"));
+        assertTrue(editor.resetTableColumnWidths().contains("table-reset-column-widths"));
+        assertTrue(editor.toString(true).contains("slot=\"table-actions\""));
+        assertTrue(editor.toString(true).contains("(waSelect)"));
     }
 }

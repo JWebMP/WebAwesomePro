@@ -6,6 +6,10 @@
 
 ---
 
+## [3.16.0] - Unreleased
+
+Added editor table actions, command options, value types, video aspect ratio and declarative toast wrappers. Added a combined Angular production and Chrome verification project. Both modules use angular-awesome@3.16.0. See the [migration guide](docs/webawesome-3.16-examples.md).
+
 ## [3.15.0]
 
 ### Added

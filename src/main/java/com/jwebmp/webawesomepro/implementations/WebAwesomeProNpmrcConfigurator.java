@@ -8,7 +8,7 @@ import java.util.Set;
 
 /**
  * Configures the .npmrc file with the Web Awesome Pro private Cloudsmith registry
- * when {@link WebAwesomeProPageConfigurator#isUseNpm()} is enabled.
+ * when {@code WebAwesomeProPageConfigurator.isUseNpm()} is enabled.
  * <p>
  * The generated .npmrc lines set up:
  * <ul>

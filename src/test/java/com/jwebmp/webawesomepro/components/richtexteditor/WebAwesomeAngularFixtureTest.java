@@ -34,6 +34,11 @@ public class WebAwesomeAngularFixtureTest {
         var ts = component.renderClassTs().toString();
         var html = component.toString(true);
         for (String directive : List.of(
+                "WaAmbianceDirective",
+                "WaTimelineDirective",
+                "WaTimelineItemDirective",
+                "WaToastDirective",
+                "WaToastItemDirective",
                 "WaCodeHighlighterDirective",
                 "WaCounterDirective",
                 "WaLightboxDirective",
@@ -62,12 +67,135 @@ public class WebAwesomeAngularFixtureTest {
     }
 
     @NgComponent("app-wa-fixture")
+    @NgImportReference(value = "signal", reference = "@angular/core")
     @NgImportReference(value = "FormControl", reference = "@angular/forms")
     @NgImportReference(value = "FormGroup", reference = "@angular/forms")
     @NgImportReference(value = "WaLightboxHideDetail", reference = "angular-awesome")
     @NgImportReference(value = "WaLightboxItemChangeDetail", reference = "angular-awesome")
     public static class FixtureComponent extends DivSimple<FixtureComponent> implements INgComponent<FixtureComponent> {
         public FixtureComponent() {
+            // Angular checks this entire template even though these unconfigured examples stay inert.
+            var catalogue = new DivSimple<>().setTag("ng-template");
+            catalogue.add(new com.jwebmp.webawesome.components.accordion.WaAccordion<>());
+            catalogue.add(new com.jwebmp.webawesome.components.accordion.WaAccordionItem<>());
+            catalogue.add(new com.jwebmp.webawesome.components.ambiance.WaAmbiance<>());
+            catalogue.add(new com.jwebmp.webawesome.components.animatedimage.WaAnimatedImage<>());
+            catalogue.add(new com.jwebmp.webawesome.components.animation.WaAnimation<>());
+            catalogue.add(new com.jwebmp.webawesome.components.avatar.WaAvatar<>());
+            catalogue.add(new com.jwebmp.webawesome.components.badge.WaBadge<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaBarChart<>());
+            catalogue.add(new com.jwebmp.webawesome.components.breadcrumb.WaBreadcrumbs<>());
+            catalogue.add(new com.jwebmp.webawesome.components.breadcrumb.WaBreadcrumbItem<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaBubbleChart<>());
+            catalogue.add(new com.jwebmp.webawesome.components.button.WaButton<>());
+            catalogue.add(new com.jwebmp.webawesome.components.button.WaButtonGroup<>());
+            catalogue.add(new com.jwebmp.webawesome.components.callout.WaCallout<>());
+            catalogue.add(new com.jwebmp.webawesome.components.card.WaCard<>());
+            catalogue.add(new com.jwebmp.webawesome.components.carousel.WaCarousel<>());
+            catalogue.add(new com.jwebmp.webawesome.components.carousel.WaCarouselItem<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaChart<>());
+            catalogue.add(new com.jwebmp.webawesome.components.checkbox.WaCheckbox<>());
+            catalogue.add(new com.jwebmp.webawesome.components.checkbox.WaCheckboxGroup<>());
+            catalogue.add(new com.jwebmp.webawesome.components.codehighlighter.WaCodeHighlighter<>());
+            catalogue.add(new com.jwebmp.webawesome.components.colorpicker.WaColorPicker<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.combobox.WaCombobox<>());
+            catalogue.add(new com.jwebmp.webawesome.components.comparison.WaComparison<>());
+            catalogue.add(new com.jwebmp.webawesome.components.copybutton.WaCopyButton<>());
+            catalogue.add(new com.jwebmp.webawesome.components.counter.WaCounter<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.datagrid.WaDataGrid<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.dateinput.WaDateInput<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.datepicker.WaDatePicker<>());
+            catalogue.add(new com.jwebmp.webawesome.components.details.WaDetails<>());
+            catalogue.add(new com.jwebmp.webawesome.components.dialog.WaDialog<>("catalogue-dialog"));
+            catalogue.add(new com.jwebmp.webawesome.components.divider.WaDivider<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaDoughnutChart<>());
+            catalogue.add(new com.jwebmp.webawesome.components.drawer.WaDrawer<>());
+            catalogue.add(new com.jwebmp.webawesome.components.button.WaDropDown<>());
+            catalogue.add(new com.jwebmp.webawesome.components.button.WaDropdownItem<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.fileinput.WaFileInput<>());
+            catalogue.add(new com.jwebmp.webawesome.components.formatbytes.WaFormatBytes<>());
+            catalogue.add(new com.jwebmp.webawesome.components.formatdate.WaFormatDate<>());
+            catalogue.add(new com.jwebmp.webawesome.components.formatnumber.WaFormatNumber<>());
+            catalogue.add(new com.jwebmp.webawesome.components.icon.WaIcon<>());
+            catalogue.add(new com.jwebmp.webawesome.components.include.WaInclude<>());
+            catalogue.add(new com.jwebmp.webawesome.components.input.WaInput<>());
+            catalogue.add(new com.jwebmp.webawesome.components.observer.WaIntersectionObserver<>());
+            catalogue.add(new com.jwebmp.webawesome.components.knowndate.WaKnownDate<>());
+            catalogue.add(new com.jwebmp.webawesome.components.lightbox.WaLightbox<>());
+            catalogue.add(new com.jwebmp.webawesome.components.lightbox.WaLightboxItem<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaLineChart<>());
+            catalogue.add(new com.jwebmp.webawesome.components.markdown.WaMarkdown<>());
+            catalogue.add(new com.jwebmp.webawesome.components.observer.WaMutationObserver<>());
+            catalogue.add(new com.jwebmp.webawesome.components.numberinput.WaNumberInput<>());
+            catalogue.add(new com.jwebmp.webawesome.components.numberticker.WaNumberTicker<>());
+            catalogue.add(new com.jwebmp.webawesome.components.select.WaSelectOption<>());
+            catalogue.add(new com.jwebmp.webawesome.components.otpinput.WaOtpInput<>());
+            catalogue.add(new com.jwebmp.webawesome.components.page.WaPage<>());
+            catalogue.add(new com.jwebmp.webawesome.components.pagination.WaPagination<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaPieChart<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaPolarAreaChart<>());
+            catalogue.add(new com.jwebmp.webawesome.components.popover.WaPopover<>());
+            catalogue.add(new com.jwebmp.webawesome.components.popup.WaPopup<>());
+            catalogue.add(new com.jwebmp.webawesome.components.progressbar.WaProgressBar<>());
+            catalogue.add(new com.jwebmp.webawesome.components.progressring.WaProgressRing<>());
+            catalogue.add(new com.jwebmp.webawesome.components.qrcode.WaQRCode<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaRadarChart<>());
+            catalogue.add(new com.jwebmp.webawesome.components.radio.WaRadio<>());
+            catalogue.add(new com.jwebmp.webawesome.components.radio.WaRadioGroup<>());
+            catalogue.add(new com.jwebmp.webawesome.components.randomcontent.WaRandomContent<>());
+            catalogue.add(new com.jwebmp.webawesome.components.rating.WaRating<>());
+            catalogue.add(new com.jwebmp.webawesome.components.relativetime.WaRelativeTime<>());
+            catalogue.add(new com.jwebmp.webawesome.components.observer.WaResizeObserver<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.richtexteditor.WaRichTextEditor<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaScatterChart<>());
+            catalogue.add(new com.jwebmp.webawesome.components.scroller.WaScroller<>());
+            catalogue.add(new com.jwebmp.webawesome.components.select.WaSelect<>());
+            catalogue.add(new com.jwebmp.webawesome.components.skeleton.WaSkeleton<>());
+            catalogue.add(new com.jwebmp.webawesome.components.range.WaRange<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.chart.WaSparkline<>());
+            catalogue.add(new com.jwebmp.webawesome.components.spinner.WaSpinner<>());
+            catalogue.add(new com.jwebmp.webawesome.components.splitpanel.WaSplitPanel<>());
+            catalogue.add(new com.jwebmp.webawesome.components.step.WaStep<>());
+            catalogue.add(new com.jwebmp.webawesome.components.stepper.WaStepper<>());
+            catalogue.add(new com.jwebmp.webawesome.components.waswitch.WaSwitch<>());
+            catalogue.add(new com.jwebmp.webawesome.components.tabgroup.WaTab<>());
+            catalogue.add(new com.jwebmp.webawesome.components.tabgroup.WaTabGroup<>());
+            catalogue.add(new com.jwebmp.webawesome.components.tabgroup.WaTabPanel<>());
+            catalogue.add(new com.jwebmp.webawesome.components.tag.WaTag<>());
+            catalogue.add(new com.jwebmp.webawesome.components.taginput.WaTagInput<>());
+            catalogue.add(new com.jwebmp.webawesome.components.textarea.WaTextArea<>());
+            catalogue.add(new com.jwebmp.webawesome.components.timeinput.WaTimeInput<>());
+            catalogue.add(new com.jwebmp.webawesome.components.timeline.WaTimeline<>());
+            catalogue.add(new com.jwebmp.webawesome.components.timeline.WaTimelineItem<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.toast.WaToast<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.toast.WaToastItemElement<>());
+            catalogue.add(new com.jwebmp.webawesome.components.tooltip.WaTooltip<>());
+            catalogue.add(new com.jwebmp.webawesome.components.tree.WaTree<>());
+            catalogue.add(new com.jwebmp.webawesome.components.tree.WaTreeItem<>());
+            catalogue.add(new com.jwebmp.webawesomepro.components.video.WaVideo<>().setAspectRatio("4 / 3"));
+            catalogue.add(new com.jwebmp.webawesomepro.components.video.WaVideoPlaylist<>());
+            catalogue.add(new com.jwebmp.webawesome.components.zoom.WaZoomableFrame<>());
+            catalogue.add(new com.jwebmp.webawesome.components.tooltip.WaTooltip<>()
+                    .bindForId("null").bindHideDelay("100").bindShowDelay("150"));
+            catalogue.add(new WaTextArea<>().bindValue("draft").onInput("codeLoaded = true"));
+            catalogue.add(new WaRichTextEditor<>().bindTwoWayValue("signalDraft"));
+            add(catalogue);
+
+            var ambiance = new com.jwebmp.webawesome.components.ambiance.WaAmbiance<>().setID("palette")
+                    .onLoad("paletteReady = true");
+            ambiance.addSource(new com.jwebmp.core.base.html.Image<>("/sample.svg"));
+            add(ambiance);
+            var timeline = new com.jwebmp.webawesome.components.timeline.WaTimeline<>().setID("history")
+                    .setLabel("History").setMarkerPlacement(com.jwebmp.webawesome.components.timeline.WaTimeline.MarkerPlacement.Alternate);
+            for (int i = 0; i < 3; i++) {
+                timeline.addItem(new com.jwebmp.webawesome.components.timeline.WaTimelineItem<>()
+                        .addOpposite(new DivSimple<>("Day " + i)).add(new DivSimple<>("Step " + i)));
+            }
+            add(timeline);
+            add(new com.jwebmp.webawesome.components.qrcode.WaQRCode<>().setID("qr")
+                    .setValue("Test").setImage("/sample.svg").setImageBackground("white").setImageCoverage(0.3));
+            add(new com.jwebmp.webawesome.components.include.WaInclude<>("/part.html#one").setID("partial"));
+            add(new com.jwebmp.webawesome.components.include.WaInclude<>("/part.html#one").setID("whole").setWithoutFragment(true));
             add(new WaCodeHighlighter<>()
                     .setID("source")
                     .setLanguage("html")
@@ -86,6 +214,7 @@ public class WebAwesomeAngularFixtureTest {
             var gallery = new WaLightbox<>()
                     .setID("gallery")
                     .setWithThumbnails(true)
+                    .bindTwoWayOpen("galleryOpen").bindTwoWayIndex("galleryIndex")
                     .setLoop(true)
                     .onShow("beforeShow($event)")
                     .onHide("beforeHide($event)")
@@ -124,20 +253,24 @@ public class WebAwesomeAngularFixtureTest {
             add(popover);
             add(button("element-anchor", "anchor = trigger"));
             add(button("virtual-anchor", "anchor = virtualAnchor"));
-            add(button("show-popover", popover.showExpression()));
+            add(button("show-popover", "$event.stopPropagation(); " + popover.showExpression()));
             add(button("hide-popover", popover.hideExpression()));
             add(button("reposition-popover", popover.repositionExpression()));
 
             var textarea = new WaTextArea<>().setID("textarea").setRows(2);
             add(textarea).add(button("scroll", textarea.scrollPosition("{ top: 20, left: 10 }")));
             add(button("read-offsets", "offsets = " + textarea.scrollPosition()));
-            add(new WaDialog<>("Dialog").setID("dialog").setBackdropColor("red"));
-            add(new WaDrawer<>().setID("drawer").bindBackdropColor("backdrop"));
+            add(new WaDialog<>("Dialog").setID("dialog").setBackdropColor("red")
+                    .bindTwoWayOpen("dialogOpen")
+                    .addLazyContent(new DivSimple<>().add(new WaDialog<>("Nested").setID("nested"))
+                            .add(new WaRichTextEditor<>().setID("lazy-editor").bindTwoWayValue("signalDraft").onInput("lazyEdits = lazyEdits + 1"))));
+            add(new WaDrawer<>().setID("drawer").bindBackdropColor("backdrop")
+                    .bindTwoWayOpen("drawerOpen").onAfterHide("drawerCloses = drawerCloses + 1")
+                    .add(new WaDialog<>("drawer-child")));
             add(new WaPage<>().setID("page").bindDisableSticky("stickySections"));
             add(button("clear-sticky", "stickySections = null"));
 
-            // Keep the editor templates type-checked even when the licensed runtime is unavailable.
-            var editors = new DivSimple<>().setTag("ng-template");
+            var editors = new DivSimple<>();
             var editor = new WaRichTextEditor<>()
                     .setID("editor")
                     .setFormat(RichTextEditorFormat.Markdown)
@@ -150,9 +283,11 @@ public class WebAwesomeAngularFixtureTest {
                     .bindEmbedProvider("embedProvider")
                     .bindSuggestions("suggestions")
                     .onSuggestionsError("suggestionError = $event.detail.request.query");
-            editors.add(editor).add(button("heading", editor.runCommand("heading", "{ level: 2 }")));
+            editors.add(editor).add(button("heading", editor.runCommandWithOptions("heading", new EditorTypes.Options().level(2))));
             editors.add(new WaRichTextEditor<>()
                     .setID("reactive-editor")
+                    .addTableAction(new com.jwebmp.webawesome.components.button.WaDropdownItem<>("Review").setValue("review"))
+                    .onTableSelect("tableAction = $any($event).detail.item.value")
                     .bindFormControl("control")
                     .setMinLength(3));
             editors.add(new WaRichTextEditor<>()
@@ -162,6 +297,11 @@ public class WebAwesomeAngularFixtureTest {
             var form = new DivSimple<>().setTag("form").addAttribute("[formGroup]", "form");
             form.add(new WaRichTextEditor<>().setFormControlName("body"));
             editors.add(form);
+            var nativeForm = new DivSimple<>().setTag("form").setID("native").addAttribute("ngNoForm", "");
+            nativeForm.add(new WaRichTextEditor<>().setName("article").setID("article").setWithCount(true)
+                    .setDefaultValue("<p>Reset</p>").setValue("<p>Initial</p>").setRequired(true)
+                    .setMinLength(3).setMaxLength(15).setToolbarPlacement(RichTextEditorToolbarPlacement.Bottom));
+            editors.add(nativeForm);
             add(editors);
         }
 
@@ -176,6 +316,15 @@ public class WebAwesomeAngularFixtureTest {
         @Override
         public List<String> fields() {
             return List.of("""
+                    signalDraft = signal('');
+                    lazyEdits = 0;
+                    tableAction = '';
+                    paletteReady = false;
+                    galleryOpen = false;
+                    galleryIndex = 0;
+                    dialogOpen = false;
+                    drawerOpen = false;
+                    drawerCloses = 0;
                     codeLoaded = false;
                     counterFinished = false;
                     tickerFinishes = 0;

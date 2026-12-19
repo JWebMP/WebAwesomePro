@@ -690,4 +690,12 @@ public class WaVideo<J extends WaVideo<J>> extends DivSimple<J> {
         }
         super.init();
     }
+
+    /** Set the native player aspect ratio, e.g. "4 / 3". Null restores the theme. */
+    @SuppressWarnings("unchecked")
+    public J setAspectRatio(String ratio) {
+        if (ratio == null) getStyles().remove("--aspect-ratio");
+        else addStyle("--aspect-ratio", ratio);
+        return (J) this;
+    }
 }

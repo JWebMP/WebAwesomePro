@@ -3,7 +3,7 @@
 ## Maven Dependency Tree (Simplified)
 
 ```
-com.jwebmp.plugins:web-awesome-pro:2.0.0-SNAPSHOT [JAR]
+com.jwebmp.plugins:web-awesome-pro:2.0.3-SNAPSHOT [JAR]
 ├── com.jwebmp.client:jwebmp-client [transitive]
 ├── com.jwebmp.plugins:web-awesome [transitive]
 ├── com.jwebmp.plugins:font-awesome-pro [optional]
@@ -22,9 +22,10 @@ com.jwebmp.webawesomepro:WebAwesomeProInclusionModule [Guiced SPI]
 ## Angular Module Dependencies
 
 ```
-WaPageModule (from components/page/)
-├── WebAwesome library (custom elements)
-└── Angular CommonModule
+Generated standalone host
+  angular-awesome@3.16.0 (standard and Pro)
+  @angular/forms (as needed)
+  One external Web Awesome Pro 3.16.0 distribution
 ```
 
 ## Service Provider Interfaces (SPI)
